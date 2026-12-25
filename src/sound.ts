@@ -39,6 +39,8 @@ export function hush() {
   glide(p, 0, 2000, () => { try { p.remove(); } catch {} });
 }
 const native = Platform.OS !== 'web';
-export const tap = () => { if (native && get().haptics) Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {}); };
-export const softTap = () => { if (native && get().haptics) Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Soft).catch(() => {}); };
-export const chime = () => { if (native && get().haptics) Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {}); };
+// Android browsers can vibrate; iPhone Safari cannot and ignores this.
+const buzz = (ms: number | number[]) => { if (!native && get().haptics) try { (globalThis as any).navigator?.vibrate?.(ms); } catch {} };
+export const tap = () => { buzz(10); if (native && get().haptics) Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {}); };
+export const softTap = () => { buzz(18); if (native && get().haptics) Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Soft).catch(() => {}); };
+export const chime = () => { buzz([25, 70, 40]); if (native && get().haptics) Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {}); };
