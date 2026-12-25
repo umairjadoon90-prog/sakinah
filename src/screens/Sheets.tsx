@@ -50,7 +50,7 @@ export function SettingsSheet({ open, onClose }: P) {
       </View>
       <View style={{ gap: 6 }}>
         <Title size={23}>Sources</Title>
-        <Body size={15}>Qur’an: Hafs text of the King Fahd Complex. Urdu by Fateh Muhammad Jalandhry, English by Umm Muhammad (Saheeh International). Ahadith: the published Arabic, Urdu and English texts of the collections named under each one. Recitation: Mishary Rashid Alafasy, streamed from EveryAyah.</Body>
+        <Body size={15}>Qur’an: Hafs text and Indo-Pak lettering of the King Fahd Complex. Urdu by Fateh Muhammad Jalandhry, English by Umm Muhammad (Saheeh International). Ahadith: the published Arabic, Urdu and English texts of the collections named under each one. Recitation: Mishary Rashid Alafasy, streamed from EveryAyah.</Body>
         <Body size={15}>Your duas, salah marks and dhikr counts stay on this device.</Body>
       </View>
     </Sheet>

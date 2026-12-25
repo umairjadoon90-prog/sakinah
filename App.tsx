@@ -26,7 +26,7 @@ function Door({ onOpen }: { onOpen: () => void }) {
   return (
     <Animated.View style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, opacity: veil }}>
       <Pressable accessibilityLabel="Enter" onPress={leave} style={{ flex: 1, backgroundColor: '#060d1f', alignItems: 'center', justifyContent: 'center', padding: 24 }}>
-        <Animated.View style={{ opacity: text }}><Quran size={33} style={{ textAlign: 'center' }}>بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</Quran><Body style={{ textAlign: 'center' }}>Assalamu alaikum</Body></Animated.View>
+        <Animated.View style={{ opacity: text }}><Quran size={33} style={{ textAlign: 'center' }}>بِسۡمِ اللّٰهِ الرَّحۡمٰنِ الرَّحِيۡمِ</Quran><Body style={{ textAlign: 'center' }}>Assalamu alaikum</Body></Animated.View>
       </Pressable>
     </Animated.View>
   );
@@ -64,7 +64,7 @@ function Main() {
   );
 }
 export default function App() {
-  const [fonts, fontError] = useFonts({ AmiriQuran: require('./assets/fonts/AmiriQuran.ttf'), Nastaliq: require('./assets/fonts/Nastaliq.ttf'), Cormorant: require('./assets/fonts/Cormorant.ttf') });
+  const [fonts, fontError] = useFonts({ IndoPak: require('./assets/fonts/IndoPak.ttf'), Nastaliq: require('./assets/fonts/Nastaliq.ttf'), Cormorant: require('./assets/fonts/Cormorant.ttf') });
   const [ready, setReady] = useState(false);
   useEffect(() => { initAudio(); loadStore().finally(() => setReady(true)); if (Platform.OS === 'web') document.body.style.backgroundColor = '#060d1f'; }, []);
   return <SafeAreaProvider style={{ backgroundColor: '#060d1f' }}>{ready && (fonts || fontError) ? <Main /> : null}</SafeAreaProvider>;

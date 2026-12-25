@@ -7,7 +7,7 @@ import { ambient, chime, hush, softTap } from '../sound';
 import { set, useStore } from '../store';
 import { Body, Btn, C, Quran, Title, s } from '../ui';
 
-const WORDS = ['اللَّهُ', 'سُبْحَانَ اللَّهِ', 'الْحَمْدُ لِلَّهِ', 'لَا إِلَهَ إِلَّا اللَّهُ', 'أَسْتَغْفِرُ اللَّهَ'];
+const WORDS = ['اللّٰهُ', 'سُبۡحَانَ اللّٰهِ', 'الۡحَمۡدُ لِلّٰهِ', 'لَا اِلَهَ اِلَّا اللّٰهُ', 'اَسۡتَغۡفِرُ اللّٰهَ'];
 const IN = 4000, OUT = 6000;
 const SOUNDS = [['rain', 'Rain'], ['river', 'River'], ['sea', 'Sea'], ['wind', 'Wind'], ['off', 'Silence']] as const;
 
@@ -68,7 +68,7 @@ export function Sakoon({ sitting, setSitting }: { sitting: boolean; setSitting: 
   return (
     <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', gap: 24, paddingTop: inset.top + 30, paddingBottom: 120, paddingHorizontal: 26, width: '100%', maxWidth: 560, alignSelf: 'center' }}>
       <View>
-        <Quran size={30} style={{ textAlign: 'center' }}>أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ</Quran>
+        <Quran size={30} style={{ textAlign: 'center' }}>اَلَا بِذِكۡرِ اللّٰهِ تَطۡمَئِنُّ الۡقُلُوۡبُ</Quran>
         <Body style={{ textAlign: 'center' }} color={C.ink}>Unquestionably, by the remembrance of Allah hearts are assured. Qur’an 13:28</Body>
       </View>
       {ended && <Title size={28} color={C.lamp} style={{ textAlign: 'center' }}>Alhamdulillah. Stay a moment and make dua.</Title>}

@@ -7,12 +7,15 @@ import { tap } from './sound';
 import { useStore } from './store';
 
 export const C = { ink: '#fbf6ea', soft: 'rgba(251,246,234,.78)', dim: 'rgba(251,246,234,.6)', glass: 'rgba(9,18,38,.66)', line: 'rgba(251,246,234,.16)', lamp: '#ffd58a', sheet: '#101d33', well: 'rgba(251,246,234,.08)' };
-export const F = { title: 'Cormorant', quran: 'AmiriQuran', urdu: 'Nastaliq' };
+export const F = { title: 'Cormorant', quran: 'IndoPak', urdu: 'Nastaliq' };
 
 type T = { children: ReactNode; style?: StyleProp<TextStyle>; size?: number; color?: string };
 export const Title = ({ children, style, size = 30, color = C.ink }: T) => <Text accessibilityRole="header" style={[{ fontFamily: F.title, fontSize: size, lineHeight: size * 1.14, color, fontVariant: ['lining-nums'] }, style]}>{children}</Text>;
 export const Body = ({ children, style, size = 16, color = C.soft }: T) => <Text style={[{ fontSize: size, lineHeight: size * 1.5, color }, style]}>{children}</Text>;
-export const Quran = ({ children, style, size = 27, color = C.ink }: T) => <Text style={[{ fontFamily: F.quran, fontSize: size, lineHeight: size * 2.15, color, writingDirection: 'rtl', textAlign: 'right' }, style]}>{children}</Text>;
+/** Indo-Pak letters. The font is fine-lined and may not be altered, so the web draws a hair of outline to make it easier on the eyes.
+ * It draws a flower for a comma and has no full stop, so a hadith shows a wider gap there. */
+const bolder: any = Platform.OS === 'web' ? { WebkitTextStrokeWidth: '0.45px', WebkitTextStrokeColor: 'currentcolor' } : null;
+export const Quran = ({ children, style, size = 31, color = C.ink }: T) => <Text style={[bolder, { fontFamily: F.quran, fontSize: size, lineHeight: size * 2, color, writingDirection: 'rtl', textAlign: 'right' }, style]}>{typeof children === 'string' ? children.replace(/\s*[،.]\s*/g, '\u2002 ').trim() : children}</Text>;
 export const Urdu = ({ children, style, size = 17, color = C.ink }: T) => <Text style={[{ fontFamily: F.urdu, fontSize: size, lineHeight: size * 2.3, color, writingDirection: 'rtl', textAlign: 'right' }, style]}>{children}</Text>;
 
 export const Card = ({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) => <View style={[s.card, style]}>{children}</View>;
@@ -44,7 +47,11 @@ export const IconBtn = ({ name, label, onPress, color, size }: { name: keyof typ
   <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={() => { tap(); onPress(); }} style={({ pressed }) => [s.icon, pressed && { opacity: 0.5 }]}><Icon name={name} color={color} size={size} /></Pressable>
 );
 
-export async function share(text: string) {
+/** The Indo-Pak font keeps its pause signs in code points that other apps show as unrelated words. */
+export const plain = (t: string) => t.replace(/[\ufd30-\ufd3d\ufd40-\ufdc7\ufdf0\ufdf1\ufdf3-\ufdf5]/g, '').replace(/([\u0660-\u0669])\ufdf2/g, '$1').replace(/\u0658/g, '\u0653').replace(/ ([\u0660-\u0669]+)(?=\s|$)/g, ' ﴿$1﴾');
+
+export async function share(message: string) {
+  const text = plain(message);
   try {
     const nav = (globalThis as any).navigator;
     if (Platform.OS === 'web') await (nav.share ? nav.share({ text }) : nav.clipboard.writeText(text));
@@ -74,7 +81,7 @@ export const AyahView = ({ x, center }: { x: Ayah; center?: boolean }) => (
   <View><Passage {...x} center={center} /><Source label={`Qur’an, ${x.name} ${x.ref}`} text={`${x.a}\n\n${x.u}\n\n${x.e}\n\nQur’an ${x.ref}`} /></View>
 );
 export const HadithView = ({ x }: { x: Hadith }) => (
-  <View><Passage a={x.a} u={x.u} e={x.e} size={23} /><Source label={x.ref} note={`Narrated by ${x.by}${x.g ? `. Grading: ${x.g}` : ''}`} text={`${x.a}\n\n${x.u}\n\n${x.e}\n\n${x.ref}`} /></View>
+  <View><Passage a={x.a} u={x.u} e={x.e} size={28} /><Source label={x.ref} note={`Narrated by ${x.by}${x.g ? `. Grading: ${x.g}` : ''}`} text={`${x.a}\n\n${x.u}\n\n${x.e}\n\n${x.ref}`} /></View>
 );
 
 export function Sheet({ open, title, onClose, children, scroll = true }: { open: boolean; title: string; onClose: () => void; children: ReactNode; scroll?: boolean }) {

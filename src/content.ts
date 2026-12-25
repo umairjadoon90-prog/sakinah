@@ -19,13 +19,13 @@ export const surah = (n: number): Surah => (require('./data/quran.json') as Sura
 
 export type Dhikr = { id: string; ar: string; tr: string; en: string; target: number; ref: string };
 export const DHIKR: Dhikr[] = [
-  { id: 'subhan', ar: 'سُبْحَانَ اللَّهِ', tr: 'SubhanAllah', en: 'Glory be to Allah', target: 33, ref: 'After each salah. Sahih Muslim 596' },
-  { id: 'hamd', ar: 'الْحَمْدُ لِلَّهِ', tr: 'Alhamdulillah', en: 'All praise is for Allah', target: 33, ref: 'After each salah. Sahih Muslim 596' },
-  { id: 'akbar', ar: 'اللَّهُ أَكْبَرُ', tr: 'Allahu Akbar', en: 'Allah is the Greatest', target: 34, ref: 'After each salah. Sahih Muslim 596' },
-  { id: 'istighfar', ar: 'أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ', tr: 'Astaghfirullaha wa atubu ilayh', en: 'I seek Allah’s forgiveness and turn to Him', target: 100, ref: 'The Prophet ﷺ did so more than seventy times a day. Sahih al-Bukhari 6307' },
-  { id: 'bihamdihi', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', tr: 'SubhanAllahi wa bihamdih', en: 'Glory and praise be to Allah', target: 100, ref: 'A hundred times a day. Sahih al-Bukhari 6405' },
-  { id: 'tahlil', ar: 'لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ', tr: 'La ilaha illallahu wahdahu la sharika lah…', en: 'None is worthy of worship but Allah alone, without partner. His is the dominion and His the praise, and He has power over all things', target: 100, ref: 'A hundred times a day. Sahih al-Bukhari 6403' },
-  { id: 'salawat', ar: 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ', tr: 'Durood sharif', en: 'O Allah, send blessings upon Muhammad and the family of Muhammad', target: 100, ref: 'Allah commands the believers to send salawat. Qur’an 33:56' },
+  { id: 'subhan', ar: 'سُبۡحَانَ اللّٰهِ', tr: 'SubhanAllah', en: 'Glory be to Allah', target: 33, ref: 'After each salah. Sahih Muslim 596' },
+  { id: 'hamd', ar: 'الۡحَمۡدُ لِلّٰهِ', tr: 'Alhamdulillah', en: 'All praise is for Allah', target: 33, ref: 'After each salah. Sahih Muslim 596' },
+  { id: 'akbar', ar: 'اللّٰهُ اَكۡبَرُ', tr: 'Allahu Akbar', en: 'Allah is the Greatest', target: 34, ref: 'After each salah. Sahih Muslim 596' },
+  { id: 'istighfar', ar: 'اَسۡتَغۡفِرُ اللّٰهَ وَاَتُوبُ اِلَيۡهِ', tr: 'Astaghfirullaha wa atubu ilayh', en: 'I seek Allah’s forgiveness and turn to Him', target: 100, ref: 'The Prophet ﷺ did so more than seventy times a day. Sahih al-Bukhari 6307' },
+  { id: 'bihamdihi', ar: 'سُبۡحَانَ اللّٰهِ وَبِحَمۡدِهِ', tr: 'SubhanAllahi wa bihamdih', en: 'Glory and praise be to Allah', target: 100, ref: 'A hundred times a day. Sahih al-Bukhari 6405' },
+  { id: 'tahlil', ar: 'لَا اِلَهَ اِلَّا اللّٰهُ وَحۡدَهُ لَا شَرِيكَ لَهُ، لَهُ الۡمُلۡكُ، وَلَهُ الۡحَمۡدُ، وَهُوَ عَلَى كُلِّ شَىۡءٍ قَدِيرٌ', tr: 'La ilaha illallahu wahdahu la sharika lah…', en: 'None is worthy of worship but Allah alone, without partner. His is the dominion and His the praise, and He has power over all things', target: 100, ref: 'A hundred times a day. Sahih al-Bukhari 6403' },
+  { id: 'salawat', ar: 'اللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ', tr: 'Durood sharif', en: 'O Allah, send blessings upon Muhammad and the family of Muhammad', target: 100, ref: 'Allah commands the believers to send salawat. Qur’an 33:56' },
 ];
 
 /** Topics open a YouTube search, because no channel could be confirmed as official. */

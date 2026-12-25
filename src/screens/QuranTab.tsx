@@ -13,7 +13,7 @@ const audio = (c: number, v: number) => `https://everyayah.com/data/Alafasy_128k
 const Row = memo(function Row({ v, i, on, saved, play, save }: { v: [string, string, string]; i: number; on: boolean; saved: boolean; play: (i: number) => void; save: (i: number) => void }) {
   return (
     <View style={{ paddingHorizontal: 22, paddingVertical: 18, backgroundColor: on ? 'rgba(255,213,138,.12)' : 'transparent' }}>
-      <Passage a={`${v[0]} ﴿${(i + 1).toLocaleString('ar-EG')}﴾`} u={v[1]} e={v[2]} size={28} />
+      <Passage a={v[0]} u={v[1]} e={v[2]} size={33} />
       <View style={{ flexDirection: 'row', marginLeft: -10, marginTop: 4, alignItems: 'center' }}>
         <IconBtn name={on ? 'pause' : 'play'} size={20} color={on ? C.lamp : C.soft} label={on ? 'Pause recitation' : `Listen from ayah ${i + 1}`} onPress={() => play(i)} />
         <Pressable accessibilityRole="button" onPress={() => { tap(); save(i); }} style={{ minHeight: 44, justifyContent: 'center', paddingHorizontal: 8 }}><Text style={{ color: saved ? C.lamp : C.soft, fontSize: 14 }}>{saved ? 'You stopped here' : 'Stop here'}</Text></Pressable>
@@ -56,7 +56,7 @@ function Reader({ n, from, back }: { n: number; from: number; back: () => void }
         <FlatList ref={list} key={base} data={base ? x.v.slice(base) : x.v} keyExtractor={(_, i) => String(i + base)} extraData={[at, lastRead, urdu, english]} initialNumToRender={8} windowSize={9}
           style={{ width: '100%', maxWidth: 680, alignSelf: 'center' }} contentContainerStyle={{ paddingBottom: 120 }}
           onScrollToIndexFailed={(f) => { list.current?.scrollToOffset({ offset: f.averageItemLength * f.index, animated: false }); setTimeout(() => list.current?.scrollToIndex({ index: f.index, animated: false }), 250); }}
-          ListHeaderComponent={base ? <Btn label={`Show ayat 1 to ${base}`} onPress={() => setBase(0)} style={{ margin: 16, alignSelf: 'center' }} /> : bism ? <Quran size={29} color={C.lamp} style={{ textAlign: 'center' }}>بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</Quran> : undefined}
+          ListHeaderComponent={base ? <Btn label={`Show ayat 1 to ${base}`} onPress={() => setBase(0)} style={{ margin: 16, alignSelf: 'center' }} /> : bism ? <Quran size={29} color={C.lamp} style={{ textAlign: 'center' }}>بِسۡمِ اللّٰهِ الرَّحۡمٰنِ الرَّحِيۡمِ</Quran> : undefined}
           renderItem={({ item, index }) => <Row v={item} i={index + base} on={index + base === at} saved={lastRead?.surah === n && lastRead.ayah === index + base + 1} play={play} save={save} />} />
       )}
     </View>

@@ -16,7 +16,7 @@ function TopicCard({ x, open, onPress }: { x: Topic; open: boolean; onPress: () 
       </Pressable>
       {open && x.s.map((t, i) => (
         <View key={i} style={{ marginTop: 14, paddingTop: 14, borderTopWidth: 1, borderColor: C.line }}>
-          <Passage a={t.a} u={t.u} e={t.e} size={t.q ? 26 : t.a.length > 260 ? 23 : 27} />
+          <Passage a={t.a} u={t.u} e={t.e} size={t.a.length > 260 ? 28 : 32} />
           <Source label={t.ref} note={[t.g && `Grading: ${t.g}`, t.n].filter(Boolean).join('. ')} text={`${x.t}\n\n${t.a}\n\n${t.u}\n\n${t.e}\n\n${t.ref}`} />
         </View>
       ))}
@@ -47,7 +47,7 @@ export function Masnoon() {
       </View>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
         <View style={{ flex: 1, flexDirection: 'row', alignItems: 'center', backgroundColor: C.glass, borderRadius: 26, borderWidth: 1, borderColor: hearing ? C.lamp : C.line }}>
-          <TextInput ref={input} accessibilityLabel="Search duas" value={q} onChangeText={(t) => { setMsg(''); ask(t); }} placeholder={hearing ? 'Listening…' : 'bus par charhne ki dua'} placeholderTextColor={C.dim} autoCorrect={false} autoCapitalize="none" returnKeyType="search" style={[s.input, { flex: 1, minWidth: 0, minHeight: 52, backgroundColor: 'transparent', outlineWidth: 0 }]} />
+          <TextInput ref={input} accessibilityLabel="Search duas" value={q} onChangeText={(t) => { setMsg(''); ask(t); }} placeholder={hearing ? 'Listening…' : 'bus par charhne ki dua'} placeholderTextColor={C.dim} autoCorrect={false} autoCapitalize="none" returnKeyType="search" style={[s.input, { flex: 1, minWidth: 0, minHeight: 52, backgroundColor: 'transparent', outlineWidth: 0, outlineStyle: 'none' } as any]} />
           {q ? <IconBtn name="close" size={18} color={C.soft} label="Clear search" onPress={() => { stop.current?.(); setMsg(''); ask(''); }} /> : null}
         </View>
         <Pressable accessibilityRole="button" accessibilityLabel={hearing ? 'Stop listening' : 'Speak'} onPress={talk} style={({ pressed }) => ({ width: 58, height: 58, borderRadius: 29, alignItems: 'center', justifyContent: 'center', backgroundColor: hearing ? '#fff3d6' : C.lamp, borderWidth: hearing ? 4 : 0, borderColor: C.lamp, opacity: pressed ? 0.7 : 1 })}>
