@@ -15,7 +15,7 @@ def ayat(ref):
   return ' '.join(Q[int(c),i] for i in range(int(a),int(b)+1))
 def pak(t):
   t=re.sub('لا([\u064b-\u0651]+)',r'ل\1ا',t).replace('\u0652','\u06e1')      # vowel on the lam; jazm
-  t=re.sub('(ا|ل\u0650?|\u0650|\u064e)ل(?:\u0651\u064e|\u064e\u0651)ه(?=[\u064b-\u0650\\s،.]|م\u0651|م\u064e\u0651|$)',lambda m:m[1]+'ل\u0651\u0670ه',t)  # Allah
+  t=re.sub('(ا|ل\u0650?|(?<!ج)\u0650|\u064e)ل(?:\u0651\u064e|\u064e\u0651)ه(?=[\u064b-\u0650\\s،.]|م\u0651|م\u064e\u0651|$)',lambda m:m[1]+'ل\u0651\u0670ه',t)  # Allah
   return re.sub('(^|[\\s،:(«"]|(?<=[\\s،:(«"])[وف]\u064e)[أإ](?=\u0651?[\u064e-\u0650])',r'\1ا',t)  # no hamza on an opening alif
 if __name__=='__main__':
   old=load('quran');far=[]

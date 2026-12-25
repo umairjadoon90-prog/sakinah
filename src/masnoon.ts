@@ -3,8 +3,10 @@ import json from './data/masnoon.json';
 export type Text = { a: string; u: string; e: string; ref: string; g?: string; n?: string; q?: number };
 export type Masnoon = { id: string; cat: string; t: string; u: string; w: string; k: string; s: Text[] };
 export const masnoon = json as Masnoon[];
-export const SECTIONS = [['sleep', 'Subah, shaam, neend'], ['home', 'Ghar'], ['food', 'Khana peena'], ['clothes', 'Libas'], ['clean', 'Taharat'], ['salah', 'Masjid, namaz'], ['travel', 'Safar'], ['work', 'Kaam, rizq'],
-  ['people', 'Milna julna'], ['sick', 'Bimari, nazar'], ['hard', 'Pareshani'], ['weather', 'Mausam'], ['family', 'Ghar wale'], ['death', 'Janaza']] as const;
+export const SECTIONS = [['sleep', 'Subah, shaam, neend', 'صبح، شام، نیند'], ['salah', 'Azan, masjid, namaz', 'اذان، مسجد، نماز'], ['quran', 'Qurani duaen', 'قرآنی دعائیں'], ['ask', 'Allah se maangna', 'اللہ سے مانگنا'],
+  ['home', 'Ghar', 'گھر'], ['food', 'Khana peena', 'کھانا پینا'], ['clothes', 'Libas', 'لباس'], ['clean', 'Taharat', 'طہارت'], ['travel', 'Safar', 'سفر'], ['work', 'Kaam, rizq', 'کام، رزق'],
+  ['people', 'Milna julna', 'ملنا جلنا'], ['family', 'Ghar wale', 'گھر والے'], ['sick', 'Bimari, nazar', 'بیماری، نظر'], ['hard', 'Pareshani', 'پریشانی'], ['weather', 'Mausam', 'موسم'], ['zikr', 'Zikr, durood', 'ذکر، درود'],
+  ['hajj', 'Hajj, umrah, qurbani', 'حج، عمرہ، قربانی'], ['death', 'Janaza', 'جنازہ']] as const;
 
 // Hindi script comes from iPhone voice input. Written out in Roman letters it meets the Roman Urdu words.
 const HC: Record<string, string> = { क: 'k', ख: 'kh', ग: 'g', घ: 'gh', च: 'ch', छ: 'ch', ज: 'j', झ: 'jh', ट: 't', ठ: 'th', ड: 'd', ढ: 'dh', ण: 'n', त: 't', थ: 'th', द: 'd', ध: 'dh', न: 'n', प: 'p', फ: 'ph', ब: 'b', भ: 'bh', म: 'm', य: 'y', र: 'r', ल: 'l', व: 'w', श: 'sh', ष: 'sh', स: 's', ह: 'h' };
@@ -22,6 +24,16 @@ export function fromHindi(t: string) {
   });
   return o;
 }
+
+// The usual Roman Urdu spelling of words people say when asking for a dua.
+const SAY: Record<string, string> = Object.fromEntries(('मैं main,में mein,मे mein,मुझे mujhe,मेरा mera,मेरी meri,मेरे mere,हम hum,आप aap,अभी abhi,अब ab,हूं hoon,हूँ hoon,हु hoon,है hai,हैं hain,हो ho,था tha,की ki,का ka,के ke,को ko,से se,पर par,पे pe,ने ne,और aur,या ya,तो to,जब jab,वक्त waqt,वक़्त waqt,समय waqt,'
+  + 'वाला wala,वाली wali,वाले wale,दुआ dua,दुआएं duaen,दुआएँ duaen,दुआए duaen,बताएं bataen,बताएँ bataen,बताओ batao,बताइए bataiye,बता bata,दो do,दें den,दीजिए dijiye,कौन kaun,कौनसी kaunsi,सी si,क्या kya,करना karna,करने karne,कर kar,रहा raha,रही rahi,रहे rahe,गया gaya,गई gayi,गए gaye,हुआ hua,हुई hui,'
+  + 'जा ja,जाना jana,जाने jane,आना ana,आने ane,खाना khana,खाने khane,खा kha,पीना peena,पीने peene,पानी pani,दूध doodh,सोना sona,सोने sone,उठना uthna,उठने uthne,घर ghar,बाहर bahar,निकल nikal,निकलने nikalne,वापस wapas,बस bus,ट्रेन train,ऑफिस office,काम kaam,शुरू shuru,कपड़े kapre,कपड़ा kapra,पहनने pehenne,पहनना pehenna,'
+  + 'चढ़ने charhne,चढ़ना charhna,बैठने baithne,बारिश barish,बीमार bimar,मां maa,माँ maa,परेशान pareshan,नमाज namaz,नमाज़ namaz,मस्जिद masjid,अल्लाह Allah,कुरान Quran,क़ुरान Quran,बच्चे bachay,बच्चों bachon,नहीं nahi,बहुत bohat,बाद baad,पहले pehle,हवा hawa,तेज tez,तेज़ tez,दिल dil,गुस्सा gussa,सफर safar,सफ़र safar').split(',').map((p) => { const [h, r] = p.split(' '); return [h.normalize('NFD'), r]; }));
+/** What the phone heard, always in letters we read: Hindi script becomes Roman Urdu, everything else is left as it is. */
+export const toRoman = (t: string) => t.replace(/[\u0900-\u097f]+/g, (w) => /^[।॥]+$/.test(w) ? '' : SAY[w.normalize('NFD')] ?? fromHindi(w)
+  .replace(/([aeiou][bcdfghjklmnpqrstwyz]h?)a(?=[bcdfghjklmnpqrstwyz]h?[aeiou])/g, '$1').replace(/aa/g, 'a').replace(/ee$/, 'i').replace(/oo$/, 'u').replace(/[\u0900-\u097f]/g, ''))
+  .replace(/\s+/g, ' ').trim();
 
 // One name for every form of the common verbs, in Roman and in Urdu letters.
 const VERBS: [string, RegExp][] = [

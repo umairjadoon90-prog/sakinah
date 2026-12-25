@@ -9,7 +9,7 @@ import { canListen, listen } from '../voice';
 function TopicCard({ x, open, onPress }: { x: Topic; open: boolean; onPress: () => void }) {
   return (
     <Card style={{ paddingVertical: 14 }}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open }} accessibilityLabel={x.t} onPress={() => { tap(); onPress(); }} style={{ minHeight: 48, justifyContent: 'center' }}>
+      <Pressable accessibilityRole="button" aria-expanded={open} accessibilityLabel={x.t} onPress={() => { tap(); onPress(); }} style={{ minHeight: 48, justifyContent: 'center' }}>
         <Title size={24}>{x.t}</Title>
         <Urdu size={16} color={C.lamp} style={{ textAlign: 'left' }}>{x.u}</Urdu>
         {open && <Body size={15}>{x.w}</Body>}
@@ -27,9 +27,11 @@ function TopicCard({ x, open, onPress }: { x: Topic; open: boolean; onPress: () 
 export function Masnoon() {
   const inset = useSafeAreaInsets(), input = useRef<any>(null), scroll = useRef<any>(null), stop = useRef<(() => void) | undefined>(undefined);
   const [q, setQ] = useState(''), [hearing, setHearing] = useState(false), [msg, setMsg] = useState('');
-  const [sec, setSec] = useState<string>(SECTIONS[0][0]), [picked, setPicked] = useState<string | null>();
+  const [sec, setSec] = useState<string | null>(null), [picked, setPicked] = useState<string | null>();
   const dq = useDeferredValue(q), found = useMemo(() => find(dq), [dq]), asking = dq.trim().length > 1;
-  const list = asking ? found : masnoon.filter((x) => x.cat === sec);
+  const list = asking ? found : sec ? masnoon.filter((x) => sec === 'all' || x.cat === sec) : [];
+  const here = SECTIONS.find(([id]) => id === sec);
+  const go = (id: string | null) => { tap(); setSec(id); setPicked(undefined); scroll.current?.scrollTo({ y: 0, animated: false }); };
   const open = picked === undefined ? (asking ? found[0]?.id : null) : picked; // the best answer opens by itself
   const ask = (t: string) => { setQ(t); setPicked(undefined); };
   useEffect(() => () => stop.current?.(), []);
@@ -56,9 +58,37 @@ export function Masnoon() {
       </View>
       {hearing || msg ? <View accessibilityLiveRegion="polite"><Text style={{ color: C.lamp, fontSize: 15, lineHeight: 22 }}>{hearing ? 'Boliye… for example “main bus par charhne wala hoon”' : msg}</Text></View> : null}
       {!asking && (
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginHorizontal: -18 }} contentContainerStyle={{ gap: 8, paddingHorizontal: 18 }}>{SECTIONS.map(([id, label]) => <Btn key={id} label={label} on={sec === id} style={{ minHeight: 44, paddingHorizontal: 15 }} onPress={() => { setSec(id); setPicked(undefined); }} />)}</ScrollView>
+        <>
+          {sec ? (
+            <View style={{ gap: 6 }}>
+              <Btn label="‹  Tamam sections" onPress={() => go(null)} style={{ alignSelf: 'flex-start' }} />
+              <Title size={28} style={{ marginTop: 8 }}>{here ? here[1] : 'Sab duaen'}</Title>
+            </View>
+          ) : (
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+              {[...SECTIONS, ['all', 'Sab duaen ek saath', 'سب دعائیں'] as const].map(([id, label, urdu]) => {
+                const n = id === 'all' ? masnoon.length : masnoon.filter((x) => x.cat === id).length;
+                return (
+                  <Pressable key={id} accessibilityRole="button" accessibilityLabel={`${label}, ${n}`} onPress={() => go(id)} style={({ pressed }) => ({ flexGrow: 1, flexBasis: id === 'all' ? '100%' : '46%', minHeight: 92, paddingHorizontal: 15, paddingVertical: 10, borderRadius: 20, justifyContent: 'center', backgroundColor: C.glass, borderWidth: 1, borderColor: id === 'all' ? C.lamp : C.line, opacity: pressed ? 0.7 : 1 })}>
+                    <Urdu size={17} color={C.lamp} style={{ textAlign: 'left' }}>{urdu}</Urdu>
+                    <View style={{ flexDirection: 'row', gap: 8, alignItems: 'baseline' }}>
+                      <Text style={{ flex: 1, color: C.ink, fontSize: 16, lineHeight: 21 }}>{label}</Text>
+                      <Text style={{ color: C.soft, fontSize: 15 }}>{n}</Text>
+                    </View>
+                  </Pressable>
+                );
+              })}
+            </View>
+          )}
+        </>
       )}
-      {list.map((x) => <TopicCard key={x.id} x={x} open={open === x.id} onPress={() => setPicked(open === x.id ? null : x.id)} />)}
+      {(asking || here) && list.map((x) => <TopicCard key={x.id} x={x} open={open === x.id} onPress={() => setPicked(open === x.id ? null : x.id)} />)}
+      {!asking && sec === 'all' && SECTIONS.map(([id, label]) => (
+        <View key={id} style={{ gap: 14 }}>
+          <Title size={24} style={{ marginTop: 10 }}>{label}</Title>
+          {list.filter((x) => x.cat === id).map((x) => <TopicCard key={x.id} x={x} open={open === x.id} onPress={() => setPicked(open === x.id ? null : x.id)} />)}
+        </View>
+      ))}
       {asking && !hearing && !found.length && (
         <Card><Title size={24}>No dua found for that</Title><Body style={{ marginTop: 4 }}>Try one word, such as safar, khana, kapre, barish or neend. If a situation has no authentic dua of its own, Bismillah is always a good beginning.</Body></Card>
       )}

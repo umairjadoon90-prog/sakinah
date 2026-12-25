@@ -3,8 +3,8 @@ Every Arabic, Urdu and English line is a verbatim slice "from>to" of the publish
 The build fails if a slice is not found. Titles, the "when" line and search words are ours, not scripture."""
 import json,re,sys
 D,OUT=sys.argv[1:3]
-NAMES=dict(bukhari='Sahih al-Bukhari',muslim='Sahih Muslim',abudawud='Sunan Abi Dawud',tirmidhi='Jami` at-Tirmidhi'.replace('`','‘'),ibnmajah='Sunan Ibn Majah')
-K=dict(b='bukhari',m='muslim',d='abudawud',t='tirmidhi',i='ibnmajah')
+NAMES=dict(bukhari='Sahih al-Bukhari',muslim='Sahih Muslim',abudawud='Sunan Abi Dawud',tirmidhi='Jami` at-Tirmidhi'.replace('`','‘'),ibnmajah='Sunan Ibn Majah',nasai='Sunan an-Nasa’i')
+K=dict(b='bukhari',m='muslim',d='abudawud',t='tirmidhi',i='ibnmajah',n='nasai')
 cl=lambda t:re.sub(r'\s+',' ',re.sub('[\u200e\u200f\u200c]','',t)).strip()
 C={(l,b):{x['hadithnumber']:x for x in json.load(open(f'{D}/{l}-{b}.json'))['hadiths']} for l in('ara','urd','eng') for b in K.values()}
 QS=json.load(open(f'{OUT}/quran.json'))
@@ -30,18 +30,19 @@ def cutL(t,s,w):
   r=re.sub(r'\s+([،۔,.!؟])',r'\1',r.replace('( ','(').replace(' )',')').replace('""','')); r=r.strip(' "”“’‘\'،,:;'); 
   r=r[0].upper()+r[1:]
   return r if r[-1] in '.۔!؟?)' else r+('۔' if re.search('[ا-ی]',r) else '.')
-def src(ref,a=None,u=None,e=None,eref=None):
+def src(ref,a=None,u=None,e=None,eref=None,uref=None):
   if ref[0]=='q':
     s,v=ref[1:].split(':');x=QS[int(s)-1];f,l=(v.split('-')*2)[:2];V=x['v'][int(f)-1:int(l)]
     return dict(a=' ۝ '.join(y[0] for y in V),u='۔ '.join(y[1] for y in V),e=' '.join(y[2] for y in V),ref=f"Qur’an, {x['name']} {s}:{v}",q=1)
   g=lambda l,r:C[(l,K[r[0]])][int(r[1:])]
   h=g('eng',ref);num=int(float(h.get('arabicnumber') or MISSING[ref])) if ref[0]=='m' else int(ref[1:])
-  o=dict(a=cutA(cl(g('ara',ref)['text']),a,ref),u=cutL(cl(g('urd',ref)['text']),u,ref),e=cutL(cl(g('eng',eref or ref)['text']),e,(eref or ref)),ref=f'{NAMES[K[ref[0]]]} {num}')
+  o=dict(a=cutA(cl(g('ara',ref)['text']),a,ref),u=cutL(cl(g('urd',uref or ref)['text']),u,uref or ref),e=' '.join(cutL(cl(g('eng',eref or ref)['text']),y,(eref or ref)) for y in e.split('+')),ref=f'{NAMES[K[ref[0]]]} {num}')
   if h['grades'] and ref[0] in 'dti':
     G=[x['grade'] for x in h['grades']];weak=[x for x in G if re.search(r'Da.?if|Weak',x)];assert len(weak)*2<len(G),(ref,G)
     o['g']='; '.join(f"{x['grade']} ({x['name']})" for x in h['grades'] if x['grade'] and not re.search('Isnaad Muttasil',x['grade']))
   if eref:
     n=int(float(g('eng',eref)['arabicnumber'])) if eref[0]=='m' else int(eref[1:]);o['n']=f'English from the narration in {NAMES[K[eref[0]]]} {n}'
+  if uref: o['n']=f'Urdu from the narration in {NAMES[K[uref[0]]]} {int(uref[1:])}'
   return o
 MISSING=dict(m2232='963')  # absent in the dataset; the narrations either side carry 963
 X=[]

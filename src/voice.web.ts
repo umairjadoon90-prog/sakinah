@@ -1,3 +1,5 @@
+import { toRoman } from './masnoon';
+
 const W: any = globalThis, SR = W.SpeechRecognition ?? W.webkitSpeechRecognition;
 export const canListen = !!SR;
 const KEYBOARD = 'Voice did not work here. Tap the search box and use the mic on your keyboard, or type it.';
@@ -5,7 +7,7 @@ const KEYBOARD = 'Voice did not work here. Tap the search box and use the mic on
 /** Speech to text through the phone's own service (Apple on iPhone, Google on Android). Calls `on` as words arrive, then `end` once. */
 export function listen(on: (text: string) => void, end: (problem: string) => void): () => void {
   const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  // Apple's recogniser has no Urdu, but spoken Hindi is close enough; the search reads its script too.
+  // Apple's recogniser has no Urdu, but spoken Hindi is close enough. Its script is never shown: it is written out as Roman Urdu.
   const langs = ios ? ['hi-IN', 'en-US'] : ['ur-PK', 'hi-IN'];
   let over = false, heard = false, quiet: any, rec: any;
   const finish = (problem = '') => { if (over) return; over = true; clearTimeout(quiet); try { rec?.stop(); } catch {} end(problem); };
@@ -16,7 +18,7 @@ export function listen(on: (text: string) => void, end: (problem: string) => voi
     rec.onresult = (e: any) => {
       const text = Array.from(e.results as ArrayLike<any>, (r) => r[0].transcript).join(' ').trim();
       if (over || !text) return;
-      heard = true; on(text); wait(1600); // some iPhones never send the final result
+      heard = true; on(toRoman(text)); wait(1600); // some iPhones never send the final result
     };
     rec.onerror = (e: any) => {
       if (over) return;
