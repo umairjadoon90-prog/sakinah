@@ -3,9 +3,9 @@
 A calm companion for salah, Qur'an, dhikr and reflection. Built with Expo SDK 58 for iPhone.
 
 ## Home Screen app (no Apple account)
-Turn on GitHub Pages once: **Settings > Pages > Deploy from a branch > main, /docs > Save**. Then open the page in Safari and choose **Share > Add to Home Screen**.
+The live page is served from the `gh-pages` branch, which holds a copy of `docs`. Open it in Safari and choose **Share > Add to Home Screen**.
 
-To rebuild it after a change: `npx expo export -p web --output-dir dist && python3 tools/package_web.py dist docs` (needs Python with Pillow), then commit `docs`.
+To rebuild it after a change: `npx expo export -p web --output-dir dist && python3 tools/package_web.py dist docs` (needs Python with Pillow), commit `docs`, then publish it with `git fetch origin gh-pages && git push origin $(git commit-tree HEAD:docs -p FETCH_HEAD -m "Update app"):refs/heads/gh-pages`.
 
 ## Try it in Expo Go
 1. Install **Expo Go** from the App Store, and Node.js 22 or later on any computer (Mac, Windows or Linux).
