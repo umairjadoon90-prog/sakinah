@@ -31,7 +31,9 @@ const ICONS = {
   book: 'M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14',
   breath: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z',
   beads: 'M12 3a1.6 1.6 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM6.500 5.500a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM17.500 5.500a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM4.700 11a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM19.300 11a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM8.500 15.500a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM15.500 15.500a1.600 1.600 0 1 0 0 3.200 1.600 1.600 0 0 0 0-3.200zM12 18v4',
-  voice: 'M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7',
+  voice: 'M4 10v4M8 7v10M12 4v16M16 8v8M20 10.500v3',
+  hands: 'M11 20.500V7.500a1.500 1.500 0 0 0-3 0v5L5.500 15a3 3 0 0 0-.5 3.200l1 2.300M13 20.500V7.500a1.500 1.500 0 0 1 3 0v5l2.500 2.500a3 3 0 0 1 .5 3.200l-1 2.300M12 2v2',
+  mic: 'M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7',
   gear: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
   close: 'M6 6l12 12M18 6L6 18', share: 'M12 15V3M8 7l4-4 4 4M5 12v8h14v-8', play: 'M8 5v14l11-7z', pause: 'M8 5v14M16 5v14', back: 'M15 5l-7 7 7 7', check: 'M5 12.500l4.500 4.500L19 7.500', undo: 'M4 9h10a5 5 0 0 1 0 10H8M4 9l4-4M4 9l4 4',
 };
@@ -62,7 +64,7 @@ export function Passage({ a, u, e, center, size }: { a: string; u: string; e: st
     </View>
   );
 }
-const Source = ({ label, note, text }: { label: string; note?: string; text: string }) => (
+export const Source = ({ label, note, text }: { label: string; note?: string; text: string }) => (
   <View style={s.source}>
     <View style={{ flex: 1 }}><Text style={{ color: C.lamp, fontSize: 14 }}>{label}</Text>{note ? <Text style={{ color: C.dim, fontSize: 13, marginTop: 3, lineHeight: 18 }}>{note}</Text> : null}</View>
     <IconBtn name="share" label="Share" size={20} color={C.soft} onPress={() => share(text)} />

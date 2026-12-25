@@ -7,6 +7,7 @@ import { moment } from './src/prayer';
 import { Bayan } from './src/screens/Bayan';
 import { Dhikr } from './src/screens/Dhikr';
 import { Home } from './src/screens/Home';
+import { Masnoon } from './src/screens/Masnoon';
 import { QuranTab } from './src/screens/QuranTab';
 import { Sakoon } from './src/screens/Sakoon';
 import { Sky } from './src/Sky';
@@ -14,7 +15,7 @@ import { initAudio, tap } from './src/sound';
 import { loadStore, useStore } from './src/store';
 import { Body, C, Icon, Quran } from './src/ui';
 
-const TABS = [['home', 'Home', 'home'], ['quran', 'Qur’an', 'book'], ['sakoon', 'Sakoon', 'breath'], ['dhikr', 'Dhikr', 'beads'], ['bayan', 'Bayan', 'voice']] as const;
+const TABS = [['home', 'Home', 'home'], ['quran', 'Qur’an', 'book'], ['duas', 'Duaen', 'hands'], ['sakoon', 'Sakoon', 'breath'], ['dhikr', 'Dhikr', 'beads'], ['bayan', 'Bayan', 'voice']] as const;
 type Tab = (typeof TABS)[number][0];
 
 /** The first breath of the app: Bismillah, then the sky opens. */
@@ -38,13 +39,14 @@ function Main() {
     return () => { clearInterval(t); a.remove(); };
   }, []);
   const m = useMemo(() => moment(st, now), [st.place, st.method, st.hanafi, now]); // eslint-disable-line react-hooks/exhaustive-deps
-  const dim = tab === 'home' ? 0 : tab === 'quran' ? 0.76 : sitting ? 0.3 : 0.6;
+  const dim = tab === 'home' ? 0 : tab === 'quran' || tab === 'duas' ? 0.76 : sitting ? 0.3 : 0.6;
   return (
     <View style={{ flex: 1, backgroundColor: '#060d1f' }}>
       <StatusBar style="light" />
       <Sky phase={m.phase} sun={m.sun} moon={m.moon} now={Math.floor(+now / 600000) * 600000} mode={tab === 'home' ? 'home' : sitting ? 'sitting' : 'plain'} dim={dim} />
       {tab === 'home' && <Home m={m} now={now} onSit={() => { setTab('sakoon'); setSitting(true); }} />}
       {tab === 'quran' && <QuranTab />}
+      {tab === 'duas' && <Masnoon />}
       {tab === 'sakoon' && <Sakoon sitting={sitting} setSitting={setSitting} />}
       {tab === 'dhikr' && <Dhikr />}
       {tab === 'bayan' && <Bayan />}

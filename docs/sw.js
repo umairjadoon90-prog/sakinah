@@ -1,5 +1,5 @@
 // Keeps the whole app on the phone, so it opens without internet. Recitation still streams.
-const VERSION = 'sakinah-e63424b3dce2', FILES = ["./", "app.js", "icon-180.png", "icon-192.png", "icon-512.png", "manifest.webmanifest", "media/AmiriQuran.ttf", "media/Cormorant.ttf", "media/Nastaliq.ttf", "media/rain.wav", "media/river.wav", "media/sea.wav", "media/wind.wav"];
+const VERSION = 'sakinah-15f2f5bbb5fa', FILES = ["./", "app.js", "icon-180.png", "icon-192.png", "icon-512.png", "manifest.webmanifest", "media/AmiriQuran.ttf", "media/Cormorant.ttf", "media/Nastaliq.ttf", "media/rain.wav", "media/river.wav", "media/sea.wav", "media/wind.wav"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('sakinah-') && k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {

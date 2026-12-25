@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "wake",
+  "cat": "sleep",
+  "t": "Jaagne ki dua",
+  "u": "جاگنے کی دعا",
+  "w": "On waking up",
+  "k": "uthna uthne utha uth jaagna jagna jaag subah savere wake waking woke morning get up اٹھنے اٹھا اٹھ جاگنے جاگا صبح بیدار",
+  "s": [
+   {
+    "a": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ",
+    "u": "تمام تعریفیں اس اللہ کے لیے ہیں جس نے ہمیں موت کے بعد زندگی بخشی اور اسی کی طرف ہم کو لوٹنا ہے۔",
+    "e": "All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection.",
+    "ref": "Sahih al-Bukhari 6324"
+   }
+  ]
+ },
+ {
+  "id": "morning",
+  "cat": "sleep",
+  "t": "Subah ki dua",
+  "u": "صبح کی دعا",
+  "w": "In the morning. Say the second one three times",
+  "k": "subah savere fajr morning azkar صبح فجر سویرے اذکار",
+  "s": [
+   {
+    "a": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",
+    "u": "اے اللہ! تیرے حکم سے ہم نے صبح کی اور تیرے ہی حکم سے ہم نے شام کی، تیرے حکم سے ہم زندہ ہیں اور تیرے ہی حکم سے ہم مریں گے۔",
+    "e": "O Allah, by You we enter the morning, and by You we enter the evening, and be You we live, and by You we died, and to You is the Return.",
+    "ref": "Jami‘ at-Tirmidhi 3391",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan (Bashar Awad Maarouf); Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "u": "اس اللہ کے نام سے جس کے نام لینے سے زمین اور آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی ہے، وہ سمیع و علیم (یعنی سننے اور جاننے والا ہے)",
+    "e": "In the name of Allah, when Whose name is mentioned nothing on Earth or in Heaven can cause harm, and He is the Hearer, the Knower.",
+    "ref": "Sunan Ibn Majah 3869",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Fouad Abd al-Baqi); Hasan Sahih (Shuaib Al Arnaut); Isnaad Hasan (Zubair Ali Zai)",
+    "n": "English from the narration in Sunan Abi Dawud 5088"
+   },
+   {
+    "a": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "u": "اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں۔ تو نے ہی مجھے پیدا کیا اور میں تیرا ہی بندہ ہوں میں اپنی طاقت کے مطابق تجھ سے کئے ہوئے عہد اور وعدہ پر قائم ہوں۔ ان بری حرکتوں کے عذاب سے جو میں نے کی ہیں تیری پناہ مانگتا ہوں مجھ پر نعمتیں تیری ہیں اس کا اقرار کرتا ہوں۔ میری مغفرت کر دے کہ تیرے سوا اور کوئی بھی گناہ نہیں معاف کرتا۔",
+    "e": "O Allah, You are my Lord, there is none worthy of worship except You, You created me and I am Your slave. I am adhering to Your covenant and Your promise as much as I am able to, I seek refuge in You from the evil of what I have done. I admit to You your blessings upon me, and I admit to my sins. So forgive me, for there is none who can forgive sins except You.",
+    "ref": "Sahih al-Bukhari 6306",
+    "n": "English from the narration in Jami‘ at-Tirmidhi 3393"
+   }
+  ]
+ },
+ {
+  "id": "evening",
+  "cat": "sleep",
+  "t": "Shaam ki dua",
+  "u": "شام کی دعا",
+  "w": "In the evening. Say the second one three times",
+  "k": "shaam sham maghrib asr evening azkar شام مغرب اذکار",
+  "s": [
+   {
+    "a": "اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+    "u": "ہم نے تیرے ہی حکم سے شام کی اور تیرے ہی حکم سے صبح کی تھی، تیرے ہی حکم سے ہم زندہ ہیں اور تیرا جب حکم ہو گا، ہم مر جائیں گے اور تیری ہی طرف ہمیں اٹھ کر جانا ہے۔",
+    "e": "O Allah, by You we enter the evening, and by You we enter the morning, and by You we live, and by You we die, and to You is the Resurrection.",
+    "ref": "Jami‘ at-Tirmidhi 3391",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan (Bashar Awad Maarouf); Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "u": "اس اللہ کے نام سے جس کے نام لینے سے زمین اور آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی ہے، وہ سمیع و علیم (یعنی سننے اور جاننے والا ہے)",
+    "e": "In the name of Allah, when Whose name is mentioned nothing on Earth or in Heaven can cause harm, and He is the Hearer, the Knower.",
+    "ref": "Sunan Ibn Majah 3869",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Fouad Abd al-Baqi); Hasan Sahih (Shuaib Al Arnaut); Isnaad Hasan (Zubair Ali Zai)",
+    "n": "English from the narration in Sunan Abi Dawud 5088"
+   }
+  ]
+ },
+ {
+  "id": "sleep",
+  "cat": "sleep",
+  "t": "Sone ki dua",
+  "u": "سونے کی دعا",
+  "w": "Lying down to sleep",
+  "k": "sona sone sonay so raha sota neend bistar raat sleep sleeping bed night سونے سو سونا نیند بستر رات لیٹنے",
+  "s": [
+   {
+    "a": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+    "u": "تیرے نام کے ساتھ، اے اللہ! میں مرتا اور تیرے ہی نام سے جیتا ہوں۔",
+    "e": "With Your name, O Allah, I die and I live.",
+    "ref": "Sahih al-Bukhari 6324"
+   },
+   {
+    "a": "بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+    "u": "میرے پالنے والے! تیرے نام سے میں نے اپنا پہلو رکھا ہے اور تیرے ہی نام سے اٹھاؤں گا اگر تو نے میری جان کو روک لیا تو اس پر رحم کرنا اور اگر چھوڑ دیا (زندگی باقی رکھی) تو اس کی اس طرح حفاظت کرنا جس طرح تو صالحین کی حفاظت کرتا ہے۔",
+    "e": "In Your Name, my Lord, I lay my side down, and in Your Name I raise it. And if You take my soul, then have mercy upon it, and if You release it, then protect it with that which You protect Your righteous worshipers.",
+    "ref": "Sahih al-Bukhari 6320",
+    "n": "English from the narration in Jami‘ at-Tirmidhi 3401"
+   }
+  ]
+ },
+ {
+  "id": "sleepsunnah",
+  "cat": "sleep",
+  "t": "Sone ke adaab",
+  "u": "سونے کے آداب",
+  "w": "The Prophet’s ﷺ way of going to sleep",
+  "k": "sona sone sonay neend adab adaab sunnat tareeqa bistar tasbeeh fatima sleep bed سونے نیند آداب سنت طریقہ بستر تسبیح",
+  "s": [
+   {
+    "a": "إِذَا أَتَيْتَ مَضْجَعَكَ فَتَوَضَّأْ وُضُوءَكَ لِلصَّلاَةِ، ثُمَّ اضْطَجِعْ عَلَى شِقِّكَ الأَيْمَنِ، ثُمَّ قُلِ اللَّهُمَّ أَسْلَمْتُ وَجْهِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لاَ مَلْجَأَ وَلاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ، اللَّهُمَّ آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+    "u": "جب تم اپنے بستر پر لیٹنے آؤ تو اس طرح وضو کرو جس طرح نماز کے لیے کرتے ہو۔ پھر داہنی کروٹ پر لیٹ کر یوں کہو ”اے اللہ! میں نے اپنا چہرہ تیری طرف جھکا دیا۔ اپنا معاملہ تیرے ہی سپرد کر دیا۔ میں نے تیرے ثواب کی توقع اور تیرے عذاب کے ڈر سے تجھے ہی پشت پناہ بنا لیا۔ تیرے سوا کہیں پناہ اور نجات کی جگہ نہیں۔ اے اللہ! جو کتاب تو نے نازل کی میں اس پر ایمان لایا۔ جو نبی تو نے بھیجا میں اس پر ایمان لایا۔",
+    "e": "Whenever you go to bed perform ablution like that for the prayer, lie on your right side.",
+    "ref": "Sahih al-Bukhari 247"
+   },
+   {
+    "a": "إِذَا أَخَذْتُمَا مَضَاجِعَكُمَا أَوْ أَوَيْتُمَا إِلَى فِرَاشِكُمَا فَسَبِّحَا ثَلاَثًا وَثَلاَثِينَ، وَاحْمَدَا ثَلاَثًا وَثَلاَثِينَ، وَكَبِّرَا أَرْبَعًا وَثَلاَثِينَ، فَهْوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ",
+    "u": "جب تم (رات کے وقت) اپنے بستر پر لیٹ جاؤ تو 33 مرتبہ «سبحان الله»، 33 مرتبہ «الحمد الله» اور 34 مرتبہ «الله اكبر» پڑھ لیا کرو یہ تمہارے لیے لونڈی غلام سے بہتر ہے۔",
+    "e": "When you go to bed say 'Subhan Allah' thirty-three times, 'Al hamduli l-lah' thirty three times, and Allahu Akbar' thirty four times, for that is better for you than a servant.",
+    "ref": "Sahih al-Bukhari 5361"
+   },
+   {
+    "a": "كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا فَقَرَأَ فِيهِمَا قُلْ هُوَ اللَّهُ أَحَدٌ وَقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ وَقُلْ أَعُوذُ بِرَبِّ النَّاسِ ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقْبَلَ مِنْ جَسَدِهِ يَفْعَلُ ذَلِكَ ثَلاَثَ مَرَّاتٍ",
+    "u": "ہر رات جب بستر پر آرام فرماتے تو اپنی دونوں ہتھیلیوں کو ملا کر «قل هو الله أحد»، «قل أعوذ برب الفلق» اور «قل أعوذ برب الناس» (تینوں سورتیں مکمل) پڑھ کر ان پر پھونکتے اور پھر دونوں ہتھیلیوں کو جہاں تک ممکن ہوتا اپنے جسم پر پھیرتے تھے۔ پہلے سر اور چہرہ پر ہاتھ پھیرتے اور سامنے کے بدن پر۔ یہ عمل آپ صلی اللہ علیہ وسلم تین دفعہ کرتے تھے۔",
+    "e": "Whenever the Prophet (ﷺ) went to bed every night, he used to cup his hands together and blow over it after reciting Surat Al-Ikhlas, Surat Al-Falaq and Surat An-Nas, and then rub his hands over whatever parts of his body he was able to rub, starting with his head, face and front of his body. He used to do that three times.",
+    "ref": "Sahih al-Bukhari 5017"
+   },
+   {
+    "a": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةࣱ وَلَا نَوۡمࣱۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءࣲ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+    "u": "خدا (وہ معبود برحق ہے کہ) اس کے سوا کوئی عبادت کے لائق نہیں زندہ ہمیشہ رہنے والا اسے نہ اونگھ آتی ہے نہ نیند جو کچھ آسمانوں میں اور جو کچھ زمین میں ہیں سب اسی کا ہے کون ہے جو اس کی اجازت کے بغیر اس سے (کسی کی) سفارش کر سکے جو کچھ لوگوں کے روبرو ہو رہا ہے اور جو کچھ ان کے پیچھے ہوچکا ہے اسے سب معلوم ہے اور وہ اس کی معلومات میں سے کسی چیز پر دسترس حاصل نہیں کر سکتے ہاں جس قدر وہ چاہتا ہے (اسی قدر معلوم کرا دیتا ہے) اس کی بادشاہی (اور علم) آسمان اور زمین سب پر حاوی ہے اور اسے ان کی حفاظت کچھ بھی دشوار نہیں وہ بڑا عالی رتبہ اور جلیل القدر ہے",
+    "e": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+    "ref": "Qur’an, Al-Baqara 2:255",
+    "q": 1
+   }
+  ]
+ },
+ {
+  "id": "nightclose",
+  "cat": "sleep",
+  "t": "Raat ko ghar band karna",
+  "u": "رات کو دروازے بند کرنا",
+  "w": "Before the house goes to sleep",
+  "k": "raat darwaza darwaze band batti light bartan dhakna ghar night door lock lights رات دروازہ دروازے بند بتی برتن",
+  "s": [
+   {
+    "a": "غَطُّوا الإِنَاءَ وَأَوْكُوا السِّقَاءَ وَأَغْلِقُوا الْبَابَ وَأَطْفِئُوا السِّرَاجَ فَإِنَّ الشَّيْطَانَ لاَ يَحُلُّ سِقَاءً وَلاَ يَفْتَحُ بَابًا وَلاَ يَكْشِفُ إِنَاءً",
+    "u": "برتنوں کو ڈھانک دو، مشکوں کا منہ بند کردو، دروازہ بند کردو، اورچراغ بجھادو، کیونکہ شیطان مشکیزے کامنہ نہیں کھولتا، وہ دروازہ (بھی) نہیں کھولتا، کسی برتن کو بھی نہیں کھولتاہے۔",
+    "e": "Cover vessels, waterskins, close the doors and extinguish the lamps, for the Satan does not loosen the waterskin, does not open the door and does not uncover the vessels.",
+    "ref": "Sahih Muslim 2012"
+   }
+  ]
+ },
+ {
+  "id": "baddream",
+  "cat": "sleep",
+  "t": "Bura khwab dekhne par",
+  "u": "برا خواب دیکھنے پر",
+  "w": "After a frightening dream",
+  "k": "bura khwab khawab sapna darawna dream nightmare bad خواب برا ڈراؤنا سپنا",
+  "s": [
+   {
+    "a": "الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلُمُ مِنَ الشَّيْطَانِ فَإِذَا حَلَمَ أَحَدُكُمْ حُلُمًا يَخَافُهُ فَلْيَبْصُقْ عَنْ يَسَارِهِ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا، فَإِنَّهَا لاَ تَضُرُّهُ",
+    "u": "اچھا خواب اللہ تعالیٰ کی طرف سے ہے اور برا خواب شیطان کی طرف سے ہے۔ اس لیے اگر کوئی برا اور ڈراونا خواب دیکھے تو بائیں طرف تھوتھو کر کے شیطان کے شر سے اللہ کی پناہ مانگے۔ اس عمل سے شیطان اسے کوئی نقصان نہ پہنچا سکے گا۔",
+    "e": "A good dream is from Allah, and a bad or evil dream is from Satan; so if anyone of you has a bad dream of which he gets afraid, he should spit on his left side and should seek Refuge with Allah from its evil, for then it will not harm him.",
+    "ref": "Sahih al-Bukhari 3292"
+   }
+  ]
+ },
+ {
+  "id": "nightwake",
+  "cat": "sleep",
+  "t": "Raat ko aankh khulne par",
+  "u": "رات کو آنکھ کھلنے پر",
+  "w": "Waking in the middle of the night. Any dua after it is answered",
+  "k": "raat aankh khulna tahajjud jaagna neend night wake middle رات آنکھ کھلنے تہجد",
+  "s": [
+   {
+    "a": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ. الْحَمْدُ لِلَّهِ، وَسُبْحَانَ اللَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+    "u": "اللہ کے سوا کوئی معبود نہیں وہ اکیلا ہے اس کا کوئی شریک نہیں ملک اسی کے لیے ہے اور تمام تعریفیں بھی اسی کے لیے ہیں، اور وہ ہر چیز پر قادر ہے۔ تمام تعریفیں اللہ ہی کے لیے ہیں، اللہ کی ذات پاک ہے، اللہ تعالیٰ کے سوا کوئی معبود نہیں اور اللہ سب سے بڑا ہے، اللہ کی مدد کے بغیر نہ کسی کو گناہوں سے بچنے کی طاقت ہے نہ نیکی کرنے کی ہمت۔",
+    "e": "None has the right to be worshipped but Allah. He is the Only One and has no partners. For Him is the Kingdom and all the praises are due for Him. He is Omnipotent. All the praises are for Allah. All the glories are for Allah. And none has the right to be worshipped but Allah, And Allah is Great And there is neither Might nor Power Except with Allah.",
+    "ref": "Sahih al-Bukhari 1154"
+   }
+  ]
+ },
+ {
+  "id": "leave",
+  "cat": "home",
+  "t": "Ghar se bahar nikalne ki dua",
+  "u": "گھر سے نکلنے کی دعا",
+  "w": "Stepping out of the house",
+  "k": "ghar bahar bahir nikalna nikal nikalne nikla jana jaana ja raha rahi office kaam par school leave leaving home going out outside گھر باہر نکلنے نکل نکلا جانے جا رہا دفتر",
+  "s": [
+   {
+    "a": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+    "u": "اللہ کے نام سے نکل رہا ہوں، میرا پورا پورا توکل اللہ ہی پر ہے، تمام طاقت و قوت اللہ ہی کی طرف سے ہے۔",
+    "e": "In the name of Allah, I trust in Allah; there is no might and no power but in Allah.",
+    "ref": "Sunan Abi Dawud 5095",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَىَّ",
+    "u": "اے اللہ! میں پناہ مانگتا ہوں اس بات سے کہ میں گمراہ کروں، یا گمراہ کیا جاؤں، میں خود پھسلوں یا پھسلایا جاؤں، میں خود ظلم کروں یا کسی کے ظلم کا شکار بنایا جاؤں، میں خود جہالت کروں، یا مجھ سے جہالت کی جائے۔",
+    "e": "O Allah! I seek refuge in Thee lest I stray or be led astray, or slip or made to slip, or cause injustice, or suffer injustice, or do wrong, or have wrong done to me.",
+    "ref": "Sunan Abi Dawud 5094",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Hasan Sahih (Shuaib Al Arnaut); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "enter",
+  "cat": "home",
+  "t": "Ghar wapas aane ki sunnat",
+  "u": "گھر میں داخل ہونے کی سنت",
+  "w": "Say Bismillah as you enter, and give salam to those inside",
+  "k": "ghar pohanchna pohanch pohnch pahunch pahunchna wapas wapis aana ana aane aa raha andar dakhil daakhil lautna enter entering home come back return گھر واپس آنے اندر داخل لوٹنے پہنچ",
+  "s": [
+   {
+    "a": "إِذَا دَخَلَ الرَّجُلُ بَيْتَهُ فَذَكَرَ اللَّهَ عِنْدَ دُخُولِهِ وَعِنْدَ طَعَامِهِ قَالَ الشَّيْطَانُ لاَ مَبِيتَ لَكُمْ وَلاَ عَشَاءَ",
+    "u": "جب آدمی اپنے گھر میں جاتا ہے، اور گھر میں داخل ہوتے وقت اور کھانا کھاتے وقت اللہ جل جلالہ کا نام لیتا ہے، تو شیطان (اپنے رفیقوں اور تابعداروں سے) کہتا ہے کہ نہ تمہارے یہاں رہنے کا ٹھکانہ ہے، نہ کھانا ہے۔",
+    "e": "When a person enters his house and mentions the name of Allah at the time of entering it and while eating the food, Satan says (addressing himself: You have no place to spend the night and no evening meal.",
+    "ref": "Sahih Muslim 2018"
+   }
+  ]
+ },
+ {
+  "id": "knock",
+  "cat": "home",
+  "t": "Kisi ke ghar jaane ke adaab",
+  "u": "اجازت لینے کے آداب",
+  "w": "Ask three times, then leave without taking offence",
+  "k": "kisi ghar darwaza khatkhatana ghanti ijazat mehman jaana adab adaab knock door permission visit bell دروازہ کھٹکھٹانے گھنٹی اجازت آداب",
+  "s": [
+   {
+    "a": "إِذَا اسْتَأْذَنَ أَحَدُكُمْ ثَلاَثًا فَلَمْ يُؤْذَنْ لَهُ، فَلْيَرْجِعْ",
+    "u": "جب تم میں سے کوئی کسی سے تین مرتبہ اجازت چاہے اور اجازت نہ ملے تو واپس چلا جانا چاہئے۔",
+    "e": "If anyone of you asks the permission to enter thrice, and the permission is not given, then he should return.",
+    "ref": "Sahih al-Bukhari 6245"
+   }
+  ]
+ },
+ {
+  "id": "eat",
+  "cat": "food",
+  "t": "Khana khane ki dua",
+  "u": "کھانا کھانے کی دعا",
+  "w": "Say Bismillah before the first bite",
+  "k": "khana khaana khane khaane khany kha raha roti nashta lunch dinner breakfast shuru pehle eat eating food meal before start کھانا کھانے کھا روٹی ناشتہ شروع پہلے",
+  "s": [
+   {
+    "a": "يَا غُلاَمُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+    "u": "بیٹے! بسم اللہ پڑھ لیا کرو، داہنے ہاتھ سے کھایا کرو اور برتن میں وہاں سے کھایا کرو جو جگہ تجھ سے نزدیک ہو۔",
+    "e": "O boy! Mention the Name of Allah and eat with your right hand, and eat of the dish what is nearer to you.",
+    "ref": "Sahih al-Bukhari 5376"
+   }
+  ]
+ },
+ {
+  "id": "eatforget",
+  "cat": "food",
+  "t": "Bismillah bhool jayein to",
+  "u": "کھانے میں بسم اللہ بھول جائیں تو",
+  "w": "If you remember in the middle of the meal",
+  "k": "bismillah bhool bhul bhoolna gaya khana khane beech forgot forget eating بسم بسم اللہ بھول کھانا کھانے",
+  "s": [
+   {
+    "a": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+    "u": "اس کی ابتداء و انتہاء دونوں اللہ کے نام سے۔",
+    "e": "In the name of Allah at the beginning and at the end of it.",
+    "ref": "Sunan Abi Dawud 3767",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih Lighairihi (Shuaib Al Arnaut); Isnaad Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "eatafter",
+  "cat": "food",
+  "t": "Khana khane ke baad ki dua",
+  "u": "کھانے کے بعد کی دعا",
+  "w": "When you have finished eating",
+  "k": "khana khaana khane khaane khany kha liya baad khatam ho gaya eat after finished food meal کھانا کھانے کھا بعد ختم لیا",
+  "s": [
+   {
+    "a": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+    "u": "تمام تعریفیں ہیں اس اللہ کے لیے جس نے ہمیں یہ کھانا کھلایا اور اسے ہمیں عطا کیا، میری طرف سے محنت مشقت اور جدوجہد اور قوت و طاقت کے استعمال کے بغیر۔",
+    "e": "All praise is due to Allah who fed me this and granted it as provision to me, without any effort from me nor power.",
+    "ref": "Jami‘ at-Tirmidhi 3458",
+    "g": "Hasan (Ahmad Muhammad Shakir); Hasan (Al-Albani); Hasan (Bashar Awad Maarouf); Isnaad Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ غَيْرَ مُوَدَّعٍ وَلاَ مُسْتَغْنًى عَنْهُ رَبُّنَا",
+    "u": "اللہ ہی کے لیے ہیں ساری تعریفیں، بہت زیادہ تعریفیں، پاکیزہ روزی ہے، بابرکت روزی ہے، یہ اللہ کی جانب سے ہماری آخری غذا نہ ہو اور اے ہمارے رب ہم اس سے کبھی بے نیاز نہ ہوں۔",
+    "e": "All praise is due to Allah, abundant, good, blessed praise, without being left off, nor being without need of it, O our Lord.",
+    "ref": "Jami‘ at-Tirmidhi 3456",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan Sahih (Bashar Awad Maarouf); Sahih Bukhari (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "foodadab",
+  "cat": "food",
+  "t": "Khane ke adaab",
+  "u": "کھانے کے آداب",
+  "w": "The Sunnah way of eating",
+  "k": "khana khane khaane khany adab adaab sunnat tareeqa seedha hath daayan ungli chaatna pait eat food manners etiquette کھانا کھانے آداب سنت طریقہ ہاتھ",
+  "s": [
+   {
+    "a": "إِذَا أَكَلَ أَحَدُكُمْ فَلْيَأْكُلْ بِيَمِينِهِ وَإِذَا شَرِبَ فَلْيَشْرَبْ بِيَمِينِهِ فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِشِمَالِهِ وَيَشْرَبُ بِشِمَالِهِ",
+    "u": "جب تم میں سے کوئی شخص کھاناکھائے تواپنے دائیں ہاتھ سے کھائے اور جب تم میں سے کوئی شخص پیےتواپنے دائیں ہاتھ سے پیے کیونکہ شیطان بائیں ہاتھ سے کھاتاہے اوربائیں ہاتھ سے پیتا ہے۔",
+    "e": "When any one of you intends to eat (meal), he should eat with his right hand. and when he (intends) to drink he should drink with his right hand, for the Satan eats with his left hand and drinks with his left hand.",
+    "ref": "Sahih Muslim 2020"
+   },
+   {
+    "a": "مَا عَابَ النَّبِيُّ صلى الله عليه وسلم طَعَامًا قَطُّ، إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِنْ كَرِهَهُ تَرَكَهُ",
+    "u": "نبی کریم صلی اللہ علیہ وسلم نے کبھی کسی کھانے میں کوئی عیب نہیں نکالا۔ اگر پسند ہوا تو کھا لیا اور اگر ناپسند ہوا تو چھوڑ دیا۔",
+    "e": "The Prophet (ﷺ) never criticized any food (he was invited to) but he used to eat if he liked the food, and leave it if he disliked it.",
+    "ref": "Sahih al-Bukhari 5409"
+   },
+   {
+    "a": "بِحَسْبِ ابْنِ آدَمَ أُكُلاَتٌ يُقِمْنَ صُلْبَهُ فَإِنْ كَانَ لاَ مَحَالَةَ فَثُلُثٌ لِطَعَامِهِ وَثُلُثٌ لِشَرَابِهِ وَثُلُثٌ لِنَفَسِهِ",
+    "u": "چند لقمے ہی کافی ہیں جو اس کی پیٹھ کو سیدھا رکھیں اور اگر زیادہ ہی کھانا ضروری ہو تو پیٹ کا ایک تہائی حصہ اپنے کھانے کے لیے، ایک تہائی پانی پینے کے لیے اور ایک تہائی سانس لینے کے لیے باقی رکھے۔",
+    "e": "It is sufficient for the son of Adam to eat what will support his back. If this is not possible, then a third for food, a third for drink, and third for his breath.",
+    "ref": "Jami‘ at-Tirmidhi 2380",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan Sahih (Bashar Awad Maarouf); Sahih (Zubair Ali Zai)"
+   },
+   {
+    "a": "إِذَا أَكَلَ أَحَدُكُمْ فَلاَ يَمْسَحْ يَدَهُ حَتَّى يَلْعَقَهَا",
+    "u": "جب کوئی شخص کھانا کھائے تو ہاتھ چاٹنے یا کسی کو چٹانے سے پہلے ہاتھ نہ پونچھے۔",
+    "e": "When you eat, do not wipe your hands till you have licked it, or had it licked by somebody else.",
+    "ref": "Sahih al-Bukhari 5456"
+   }
+  ]
+ },
+ {
+  "id": "water",
+  "cat": "food",
+  "t": "Pani peene ke adaab",
+  "u": "پانی پینے کے آداب",
+  "w": "Sit, say Bismillah, use the right hand, drink in three breaths",
+  "k": "pani paani peena peene pine piyo sharbat chai juice adab adaab sunnat water drink drinking tea پانی پینے پینا چائے شربت آداب",
+  "s": [
+   {
+    "a": "يَتَنَفَّسُ فِي الشَّرَابِ ثَلاَثًا وَيَقُولُ إِنَّهُ أَرْوَى وَأَبْرَأُ وَأَمْرَأُ",
+    "u": "نبی کریم صلی اللہ علیہ وسلم پینے کی چیز میں تین مرتبہ سانس لیتے تھے اور فرماتے تھے :  یہ (طریقہ) زیادہ سیر کرنے والا، زیادہ محفوظ اور زیادہ مزیدار ہے۔",
+    "e": "Allah's Messenger (ﷺ) breathed three times (outside the vessel) in the course of a drink and said:It is more thirst- quenching, healthier and more wholesome.",
+    "ref": "Sahih Muslim 2028"
+   },
+   {
+    "a": "نَهَى أَنْ يَشْرَبَ الرَّجُلُ قَائِمًا",
+    "u": "آپ نے کھڑے ہوکر پانی پینے سے منع فرمایا۔",
+    "e": "Forbade that a person should drink while standing.",
+    "ref": "Sahih Muslim 2024"
+   }
+  ]
+ },
+ {
+  "id": "milk",
+  "cat": "food",
+  "t": "Doodh peene ki dua",
+  "u": "دودھ پینے کی دعا",
+  "w": "After drinking milk",
+  "k": "doodh dudh peena peene chai lassi milk drink دودھ پینے لسی",
+  "s": [
+   {
+    "a": "اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ",
+    "u": "اے اللہ! ہمیں اس میں برکت اور مزید اس سے اچھا کھلا۔",
+    "e": "O Allah bless it for us, and grant us increase in it.",
+    "ref": "Jami‘ at-Tirmidhi 3455",
+    "g": "Hasan (Ahmad Muhammad Shakir); Hasan (Al-Albani); Hasan (Bashar Awad Maarouf); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "host",
+  "cat": "food",
+  "t": "Mezban ke liye dua",
+  "u": "میزبان کے لیے دعا",
+  "w": "When someone has fed you",
+  "k": "mezban dawat daawat mehman guest host khilaya khilane shukriya invitation میزبان دعوت مہمان کھلانے کھلایا",
+  "s": [
+   {
+    "a": "اللَّهُمَّ بَارِكْ لَهُمْ فِي مَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+    "u": "اے اللہ!تونے انھیں جو رزق دیا ہے اس میں ان کے لیے برکت ڈال دے اور ان کے گناہ بخش دے اور ان پر رحم فرما۔",
+    "e": "O Allah. bless them in what You have provided them as a sustenance; and forgive them and have mercy upon them.",
+    "ref": "Sahih Muslim 2042"
+   },
+   {
+    "a": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ وَصَلَّتْ عَلَيْكُمُ الْمَلاَئِكَةُ",
+    "u": "تمہارے پاس روزے دار افطار کیا کریں، نیک لوگ تمہارا کھانا کھائیں، اور تمہارے لیے دعائیں کریں۔",
+    "e": "May the fasting (men) break their fast with you, and the pious eat your food, and the angels pray for blessing on you.",
+    "ref": "Sunan Abi Dawud 3854",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "iftar",
+  "cat": "food",
+  "t": "Roza kholne ki dua",
+  "u": "روزہ افطار کرنے کی دعا",
+  "w": "On breaking the fast",
+  "k": "roza rozay kholna kholne iftar iftari aftari ramzan ramadan fast fasting break روزہ روزے کھولنے افطار افطاری رمضان",
+  "s": [
+   {
+    "a": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+    "u": "پیاس ختم ہو گئی، رگیں تر ہو گئیں، اور اگر اللہ نے چاہا تو ثواب مل گیا۔",
+    "e": "Thirst has gone, the arteries are moist, and the reward is sure, if Allah wills.",
+    "ref": "Sunan Abi Dawud 2357",
+    "g": "Hasan (Al-Albani); Hasan (Muhammad Muhyi Al-Din Abdul Hamid); Hasan (Shuaib Al Arnaut); Isnaad Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "newfruit",
+  "cat": "food",
+  "t": "Naya phal dekhne ki dua",
+  "u": "نیا پھل دیکھنے کی دعا",
+  "w": "When the first fruit of the season comes",
+  "k": "naya phal fruit mosam aam new season پھل نیا موسم آم",
+  "s": [
+   {
+    "a": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا وَبَارِكْ لَنَا فِي مَدِينَتِنَا وَبَارِكْ لَنَا فِي صَاعِنَا وَبَارِكْ لَنَا فِي مُدِّنَا",
+    "u": "اے اللہ!ہمارے پھلوں میں برکت عطا فرما۔ ہمارے لیے شہر (مدینہ) میں برکت عطا فرما ہمارے لیے ہمارے صاع میں بر کت عطا فر ما اور ہمارے مد میں بر کت عطا فر ما۔",
+    "e": "O Allah, bless us in our fruits; and bless us in our city; and bless us in our sa's and bless us in our mudd.",
+    "ref": "Sahih Muslim 1373"
+   }
+  ]
+ },
+ {
+  "id": "dress",
+  "cat": "clothes",
+  "t": "Kapde pehenne ki dua",
+  "u": "کپڑے پہننے کی دعا",
+  "w": "While getting dressed",
+  "k": "kapde kapre kapry kapray libas pehenna pehnna pehenne pehnne phnny phnna pehen shirt kameez qameez shalwar dress clothes wear wearing کپڑے کپڑا لباس پہننے پہن پہنا قمیص",
+  "s": [
+   {
+    "a": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+    "u": "تمام تعریفیں اللہ کے لیے ہیں جس نے مجھے یہ کپڑا پہنایا اور میری طاقت و قوت کے بغیر مجھے یہ عنایت فرمایا۔",
+    "e": "Praise be to Allah Who has clothed me with this and provided me with it through no might and power on my part.",
+    "ref": "Sunan Abi Dawud 4023",
+    "g": "Hasan (Al-Albani); Hasan (Muhammad Muhyi Al-Din Abdul Hamid); Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "إِذَا لَبِسْتُمْ وَإِذَا تَوَضَّأْتُمْ فَابْدَءُوا بِأَيَامِنِكُمْ",
+    "u": "جب تم کپڑے پہنو اور جب وضو کرو تو اپنے داہنے سے شروع کرو۔",
+    "e": "When you put on (a garment) and when you perform ablution, you should begin with your right side.",
+    "ref": "Sunan Abi Dawud 4141",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih (Shuaib Al Arnaut); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "newdress",
+  "cat": "clothes",
+  "t": "Naye kapde pehenne ki dua",
+  "u": "نیا کپڑا پہننے کی دعا",
+  "w": "Wearing something new for the first time",
+  "k": "naya naye nai kapde kapre kapry libas pehenna pehenne phnny suit jora eid new clothes dress نیا نئے نئی کپڑے کپڑا لباس پہننے جوڑا عید",
+  "s": [
+   {
+    "a": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+    "u": "اے اللہ! سب تعریفیں تیرے لیے ہیں تو نے ہی مجھے پہنایا ہے، میں تجھ سے اس کی بھلائی اور جس کے لیے یہ کپڑا بنایا گیا ہے اس کی بھلائی کا سوال کرتا ہوں اور اس کی برائی اور جس کے لیے یہ بنایا گیا ہے اس کی برائی سے تیری پناہ چاہتا ہوں۔",
+    "e": "O Allah, praise be to Thee! as Thou hast clothed me with it, I ask Thee for its good and the good of that for which it was made, and I seek refuge in Thee from its evil and the evil of that for which it was made.",
+    "ref": "Sunan Abi Dawud 4020",
+    "g": "Sahih (Al-Albani); Isnaad Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "shoes",
+  "cat": "clothes",
+  "t": "Joota pehenne ka tareeqa",
+  "u": "جوتا پہننے کا طریقہ",
+  "w": "Right shoe on first, left shoe off first",
+  "k": "joota joote jootay juta jutay chappal pehenna pehenne utarna shoe shoes sandals slippers جوتا جوتے چپل پہننے اتارنے",
+  "s": [
+   {
+    "a": "إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيَمِينِ وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ، لِتَكُنِ الْيُمْنَى أَوَّلَهُمَا تُنْعَلُ وَآخِرَهُمَا تُنْزَعُ",
+    "u": "جب تم میں سے کوئی شخص جوتا پہنے تو دائیں طرف سے شروع کرے اور جب اتارے تو بائیں طرف سے اتارے تاکہ داہنی جانب پہننے میں اول ہو اور اتارنے میں آخر ہو۔",
+    "e": "If you want to put on your shoes, put on the right shoe first; and if you want to take them off, take the left one first. Let the right shoe be the first to be put on and the last to be taken off.",
+    "ref": "Sahih al-Bukhari 5855"
+   }
+  ]
+ },
+ {
+  "id": "toiletin",
+  "cat": "clean",
+  "t": "Bathroom jaane ki dua",
+  "u": "بیت الخلاء جانے کی دعا",
+  "w": "Before entering, left foot first",
+  "k": "bathroom washroom toilet hammam baitul khala latrine jana jaana jaane andar dakhil enter restroom باتھ روم واش ٹوائلٹ بیت الخلاء حمام جانے",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "u": "اے اللہ! میں ناپاک جنوں اور ناپاک جنیوں سے تیری پناہ مانگتا ہوں۔",
+    "e": "O Allah, I seek Refuge with You from all offensive and wicked things.",
+    "ref": "Sahih al-Bukhari 142"
+   }
+  ]
+ },
+ {
+  "id": "toiletout",
+  "cat": "clean",
+  "t": "Bathroom se nikalne ki dua",
+  "u": "بیت الخلاء سے نکلنے کی دعا",
+  "w": "After coming out",
+  "k": "bathroom washroom toilet hammam baitul khala latrine nikalna nikalne bahar bahir nikal baad leave out restroom باتھ روم واش ٹوائلٹ بیت الخلاء حمام نکلنے باہر نکل بعد",
+  "s": [
+   {
+    "a": "غُفْرَانَكَ",
+    "u": "اے اللہ! میں تیری بخشش چاہتا ہوں۔",
+    "e": "Grant me Thy forgiveness.",
+    "ref": "Sunan Abi Dawud 30",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Isnaad Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "wudu",
+  "cat": "clean",
+  "t": "Wuzu ki dua",
+  "u": "وضو کی دعا",
+  "w": "Begin with Bismillah, and say this when you finish",
+  "k": "wuzu wudu wazu vuzu wozu ablution baad shuru وضو بعد شروع",
+  "s": [
+   {
+    "a": "لاَ وُضُوءَ لِمَنْ لَمْ يَذْكُرِ اسْمَ اللَّهِ تَعَالَى عَلَيْهِ",
+    "u": "اس شخص کا وضو نہیں جس نے وضو کے شروع میں «بسم الله» نہیں کہا۔",
+    "e": "The ablution of a person who does not mention the name of Allah (in the beginning) is not valid.",
+    "ref": "Sunan Abi Dawud 101",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+    "u": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود برحق نہیں وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد اس کے بندے اور رسول ہیں، اے اللہ! مجھے توبہ کرنے والوں اور پاک رہنے والوں میں سے بنا دے۔",
+    "e": "I testify that none has the right to be worshipped but Allah Alone, there are no partners for Him. And I testify that Muhammad is His servant and Messenger. O Allah! Make me among the repentant, and make me among those who purify themselves.",
+    "ref": "Jami‘ at-Tirmidhi 55",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "siwak",
+  "cat": "clean",
+  "t": "Miswak aur safai",
+  "u": "مسواک اور صفائی",
+  "w": "Cleanliness is part of the Sunnah",
+  "k": "miswak daant brush toothbrush safai nakhun naakhun baal kaatna mooch teeth nails hair clean مسواک دانت برش صفائی ناخن بال مونچھ",
+  "s": [
+   {
+    "a": "لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ",
+    "u": "اگر مجھے اپنی امت یا لوگوں کی تکلیف کا خیال نہ ہوتا تو میں ہر نماز کے لیے ان کو مسواک کا حکم دے دیتا۔",
+    "e": "If I had not found it hard for my followers or the people, I would have ordered them to clean their teeth with Siwak for every prayer.",
+    "ref": "Sahih al-Bukhari 887"
+   },
+   {
+    "a": "وُقِّتَ لَنَا فِي قَصِّ الشَّارِبِ وَتَقْلِيمِ الأَظْفَارِ وَنَتْفِ الإِبْطِ وَحَلْقِ الْعَانَةِ أَنْ لاَ نَتْرُكَ أَكْثَرَ مِنْ أَرْبَعِينَ لَيْلَةً",
+    "u": "ہمارے لیے مونچھیں کترنے، ناخن تراشنے، بغل کے بال اکھیڑنے اور زیر ناف بال مونڈنے کے لیے وقت مقرر کر دیا گیا کہ ہم ان کو چالیس دن سےزیادہ نہ چھوڑیں۔",
+    "e": "A time limit has been prescribed for us for clipping the moustache, cutting the nails, plucking hair under the armpits, shaving the pubes, that it should not be neglected far more than forty nights.",
+    "ref": "Sahih Muslim 258"
+   }
+  ]
+ },
+ {
+  "id": "masjidin",
+  "cat": "salah",
+  "t": "Masjid mein dakhil hone ki dua",
+  "u": "مسجد میں داخل ہونے کی دعا",
+  "w": "Entering, right foot first",
+  "k": "masjid mosque namaz jana jaana jaane andar dakhil daakhil enter entering مسجد نماز جانے اندر داخل",
+  "s": [
+   {
+    "a": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "u": "اے اللہ! میرے لئے اپنی رحمت کے دروازے کھول دے۔",
+    "e": "O Allah! open for me the doors of Thy mercy.",
+    "ref": "Sahih Muslim 713"
+   }
+  ]
+ },
+ {
+  "id": "masjidout",
+  "cat": "salah",
+  "t": "Masjid se nikalne ki dua",
+  "u": "مسجد سے نکلنے کی دعا",
+  "w": "Leaving, left foot first",
+  "k": "masjid mosque nikalna nikalne nikal bahar bahir wapas leave leaving exit مسجد نکلنے نکل باہر",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "u": "اے اللہ! میں تجھ سے تیرے فضل کا سوال کرتاہوں۔",
+    "e": "O Allah! I beg of Thee Thy Grace.",
+    "ref": "Sahih Muslim 713"
+   }
+  ]
+ },
+ {
+  "id": "azan",
+  "cat": "salah",
+  "t": "Azan ke baad ki dua",
+  "u": "اذان کے بعد کی دعا",
+  "w": "Repeat the adhan after the mu’adhdhin, then say this",
+  "k": "azan azaan adhan athan sunna sunne baad call prayer hear اذان بعد سن سننے",
+  "s": [
+   {
+    "a": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+    "u": "اے اللہ! اس کامل پکار کے رب اور کھڑی ہونے والی نماز کے رب! محمد (صلی اللہ علیہ وسلم) کو قرب اور فضیلت عطا فرما اور انہیں مقام محمود پر کھڑا کیجؤ۔ جس کا تو نے ان سے وعدہ کیا ہے۔",
+    "e": "O Allah! Lord of this perfect call (perfect by not ascribing partners to You) and of the regular prayer which is going to be established, give Muhammad the right of intercession and illustriousness, and resurrect him to the best and the highest place in Paradise that You promised him.",
+    "ref": "Sahih al-Bukhari 4719",
+    "n": "English from the narration in Sahih al-Bukhari 614"
+   }
+  ]
+ },
+ {
+  "id": "aftersalah",
+  "cat": "salah",
+  "t": "Namaz ke baad ki dua",
+  "u": "نماز کے بعد کی دعا",
+  "w": "After the salam. First say Astaghfirullah three times",
+  "k": "namaz namaaz salah salam pherna baad farz tasbeeh prayer after نماز بعد سلام فرض تسبیح",
+  "s": [
+   {
+    "a": "اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ",
+    "u": "اے اللہ! تو ہی سلام ہے اور سلامتی تیری ہی طرف سے ہے، تو صاحب رفعت و برکت ہے، اے جلال والے اور عزت بخشنے والے۔",
+    "e": "O Allah! Thou art Peace, and peace comes from Thee; Blessed art Thou, O Possessor of Glory and Honour.",
+    "ref": "Sahih Muslim 591"
+   },
+   {
+    "a": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةࣱ وَلَا نَوۡمࣱۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءࣲ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+    "u": "خدا (وہ معبود برحق ہے کہ) اس کے سوا کوئی عبادت کے لائق نہیں زندہ ہمیشہ رہنے والا اسے نہ اونگھ آتی ہے نہ نیند جو کچھ آسمانوں میں اور جو کچھ زمین میں ہیں سب اسی کا ہے کون ہے جو اس کی اجازت کے بغیر اس سے (کسی کی) سفارش کر سکے جو کچھ لوگوں کے روبرو ہو رہا ہے اور جو کچھ ان کے پیچھے ہوچکا ہے اسے سب معلوم ہے اور وہ اس کی معلومات میں سے کسی چیز پر دسترس حاصل نہیں کر سکتے ہاں جس قدر وہ چاہتا ہے (اسی قدر معلوم کرا دیتا ہے) اس کی بادشاہی (اور علم) آسمان اور زمین سب پر حاوی ہے اور اسے ان کی حفاظت کچھ بھی دشوار نہیں وہ بڑا عالی رتبہ اور جلیل القدر ہے",
+    "e": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+    "ref": "Qur’an, Al-Baqara 2:255",
+    "q": 1
+   }
+  ]
+ },
+ {
+  "id": "insalah",
+  "cat": "salah",
+  "t": "Namaz mein salam se pehle",
+  "u": "نماز میں سلام سے پہلے کی دعا",
+  "w": "At the end of the salah, before the salam",
+  "k": "namaz namaaz attahiyat tashahhud durood salam pehle prayer before نماز التحیات تشہد سلام پہلے",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+    "u": "اے اللہ! میں نے اپنے نفس پر بہت ظلم کیا ہے اور گناہوں کا بخشنے والا صرف تو ہی ہے، تو اپنی عنایت سے میرے گناہ بخش دے، اور مجھ پر رحم فرما، تو غفور و رحیم۔",
+    "e": "O Allah, I have wronged myself greatly and no one forgives sins but You, so grant me forgiveness from You and have mercy on me, for You are the Oft-Forgiving, Most Merciful.",
+    "ref": "Sunan Ibn Majah 3835",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Fouad Abd al-Baqi); Sahih (Shuaib Al Arnaut); Sahih - Agreed Upon (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "durood",
+  "cat": "salah",
+  "t": "Durood Ibrahim",
+  "u": "درودِ ابراہیمی",
+  "w": "The durood the Prophet ﷺ taught",
+  "k": "durood darood durud ibrahimi salawat jumma juma friday jummah درود ابراہیمی صلوات جمعہ",
+  "s": [
+   {
+    "a": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+    "u": "اے اللہ! اپنی رحمت نازل فرما محمد صلی اللہ علیہ وسلم پر اور آل محمد صلی اللہ علیہ وسلم پر جیسا کہ تو نے اپنی رحمت نازل فرمائی ابراہیم پر اور آل ابراہیم علیہ السلام پر۔ بیشک تو بڑی خوبیوں والا اور بزرگی والا ہے۔ اے اللہ! برکت نازل فرما محمد پر اور آل محمد پر جیسا کہ تو نے برکت نازل فرمائی ابراہیم پر اور آل ابراہیم پر۔ بیشک تو بڑی خوبیوں والا اور بڑی عظمت والا ہے۔",
+    "e": "O Allah! Send Your Mercy on Muhammad and on the family of Muhammad, as You sent Your Mercy on Abraham and on the family of Abraham, for You are the Most Praise-worthy, the Most Glorious. O Allah! Send Your Blessings on Muhammad and the family of Muhammad, as You sent your Blessings on Abraham and on the family of Abraham, for You are the Most Praise-worthy, the Most Glorious.",
+    "ref": "Sahih al-Bukhari 3370"
+   }
+  ]
+ },
+ {
+  "id": "qunoot",
+  "cat": "salah",
+  "t": "Witr mein qunoot",
+  "u": "وتر میں دعائے قنوت",
+  "w": "In witr. The Hanafi qunoot, “Allahumma inna nasta‘inuka”, is also well known",
+  "k": "witr vitr vitar qunoot qunut kunoot isha وتر قنوت عشاء",
+  "s": [
+   {
+    "a": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ وَبَارِكْ لِي فِيمَا أَعْطَيْتَ وَقِنِي شَرَّ مَا قَضَيْتَ فَإِنَّكَ تَقْضِي وَلاَ يُقْضَى عَلَيْكَ وَإِنَّهُ لاَ يَذِلُّ مَنْ وَالَيْتَ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+    "u": "اے اللہ! مجھے ہدایت دے کر ان لوگوں کے زمرہ میں شامل فرما جنہیں تو نے ہدایت سے نوازا ہے، مجھے عافیت دے کر ان لوگوں میں شامل فرما جنہیں تو نے عافیت بخشی ہے، میری سرپرستی فرما کر، ان لوگوں میں شامل فرما جن کی تو نے سرپرستی کی ہے، اور جو کچھ تو نے مجھے عطا فرمایا ہے اس میں برکت عطا فرما، اور جس شر کا تو نے فیصلہ فرما دیا ہے اس سے مجھے محفوظ رکھ، یقیناً فیصلہ تو ہی صادر فرماتا ہے، تیرے خلاف فیصلہ صادر نہیں کیا جا سکتا، اور جس کا تو والی ہو وہ کبھی ذلیل و خوار نہیں ہو سکتا، اے ہمارے رب! تو بہت برکت والا اور بہت بلند و بالا ہے۔",
+    "e": "O Allah guide me among those You have guided, pardon me among those You have pardoned, befriend me among those You have befriended, bless me in what You have granted, and save me from the evil that You decreed. Indeed You decree, and none can pass decree, and none can pass decree upon You, indeed he is not humiliated whom You have befriended, blessed are You our Lord and Exalted.",
+    "ref": "Jami‘ at-Tirmidhi 464",
+    "g": "Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "qadr",
+  "cat": "salah",
+  "t": "Laylatul Qadr ki dua",
+  "u": "لیلۃ القدر کی دعا",
+  "w": "On the odd nights at the end of Ramadan",
+  "k": "laylatul lailatul qadr shab shabe raat ramzan ramadan maafi night of power شب قدر لیلۃ القدر رمضان معافی",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+    "u": "اے اللہ! تو عفو و درگزر کرنے والا مہربان ہے، اور عفو و درگزر کرنے کو تو پسند کرتا ہے، اس لیے تو ہمیں معاف و درگزر کر دے۔",
+    "e": "O Allah, indeed You are Pardoning, [Generous,] You love pardon, so pardon me.",
+    "ref": "Jami‘ at-Tirmidhi 3513",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan Sahih (Bashar Awad Maarouf); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "hajj",
+  "cat": "salah",
+  "t": "Labbaik (Hajj aur Umrah)",
+  "u": "تلبیہ (حج اور عمرہ)",
+  "w": "From putting on ihram",
+  "k": "hajj haj umrah umra ihram labbaik talbiyah makkah kaaba حج عمرہ احرام لبیک تلبیہ مکہ",
+  "s": [
+   {
+    "a": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ",
+    "u": "حاضر ہوں اے اللہ! حاضر ہوں میں، تیرا کوئی شریک نہیں۔ حاضر ہوں، تمام حمد تیرے ہی لیے ہے اور تمام نعمتیں تیری ہی طرف سے ہیں، بادشاہت تیری ہی ہے تیرا کوئی شریک نہیں۔",
+    "e": "I respond to Your call O Allah, I respond to Your call, and I am obedient to Your orders, You have no partner, I respond to Your call All the praises and blessings are for You, All the sovereignty is for You, And You have no partners with You.",
+    "ref": "Sahih al-Bukhari 1549"
+   }
+  ]
+ },
+ {
+  "id": "ride",
+  "cat": "travel",
+  "t": "Sawari par baithne ki dua",
+  "u": "سواری پر بیٹھنے کی دعا",
+  "w": "Bus, car, bike, train or plane: say Bismillah, sit, then this",
+  "k": "sawari savari bas chalana chalane chalani gaari gari gaadi bus car bike motorcycle motorbike rickshaw taxi uber careem train rail plane jahaz jahaaz chadhna charhna charhny charhne chadhne chadh charh baithna baithne beth baith drive driving safar ride riding sit vehicle metro van سواری گاڑی بس کار بائیک موٹر سائیکل رکشہ ٹیکسی ٹرین ریل جہاز چڑھنے چڑھ بیٹھنے بیٹھ سفر ڈرائیو",
+  "s": [
+   {
+    "a": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+    "u": "پاک ہے وہ ذات جس نے اس جانور کو ہمارے تابع کر دیا اور ہم اس کو دبا نہ سکتے تھے اور ہم اپنے پروردگار کے پاس لوٹ جانے والے ہیں۔",
+    "e": "Hallowed is He Who subdued for us this (ride) and we were not ourselves powerful enough to use It as a ride, and we are going to return to our Lord.",
+    "ref": "Sahih Muslim 1342"
+   }
+  ]
+ },
+ {
+  "id": "travel",
+  "cat": "travel",
+  "t": "Safar ki dua",
+  "u": "سفر کی دعا",
+  "w": "Setting out on a journey, after Allahu Akbar three times",
+  "k": "safar journey travel travelling trip flight jahaz jahaaz airport lamba shehar rawana jana سفر جہاز فلائٹ روانہ شہر لمبا",
+  "s": [
+   {
+    "a": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالأَهْلِ",
+    "u": "پاک ہے وہ ذات جس نے اس جانور کو ہمارے تابع کر دیا اور ہم اس کو دبا نہ سکتے تھے اور ہم اپنے پروردگار کے پاس لوٹ جانے والے ہیں۔ اے اللہ! ہم تجھ سے اپنے اس سفر میں نیکی اور پرہیزگاری مانگتے ہیں اور ایسے کام کا سوال کرتے ہیں جسے تو پسند کرے۔ اے اللہ! ہم پر اس سفر کو آسان کر دے اور اس کی مسافت کو ہم پر تھوڑا کر دے۔ اے اللہ تو ہی سفر میں رفیق سفر اور گھر میں نگران ہے۔ اے اللہ! میں تجھ سے سفر کی تکلیفوں اور رنج و غم سے اور اپنے مال اور گھر والوں میں برے حال میں لوٹ کر آنے سے تیری پناہ مانگتا ہوں۔",
+    "e": "Hallowed is He Who subdued for us this (ride) and we were not ourselves powerful enough to use It as a ride, and we are going to return to our Lord. O Allah, we seek virtue and piety from Thee in this journey of ours and the act which pleaseth Thee. O Allah, lighten this journey of ours, and make its distance easy for us. O Allah, Thou art (our) companion during the journey, and guardian of (our) family. O Allah, I seek refuge with Thee from hardships of the journey, gloominess of the sights, and finding of evil changes in property and family on return.",
+    "ref": "Sahih Muslim 1342"
+   }
+  ]
+ },
+ {
+  "id": "return",
+  "cat": "travel",
+  "t": "Safar se wapsi ki dua",
+  "u": "سفر سے واپسی کی دعا",
+  "w": "Coming home from a journey",
+  "k": "safar aana wapas wapis wapsi lautna laut journey travel return returning back سفر واپس واپسی لوٹنے لوٹ",
+  "s": [
+   {
+    "a": "آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ",
+    "u": "ہم لوٹنے والے ہیں، توبہ کرنے والے، خاص اپنے رب کی عبادت کرنے والے اور اسی کی تعریف کرنے والے ہیں۔",
+    "e": "We are returning, repentant, worshipping our Lord. and praising Him.",
+    "ref": "Sahih Muslim 1342"
+   }
+  ]
+ },
+ {
+  "id": "farewell",
+  "cat": "travel",
+  "t": "Musafir ko rukhsat karna",
+  "u": "مسافر کو رخصت کرنے کی دعا",
+  "w": "Saying goodbye to someone who is travelling",
+  "k": "rukhsat alvida khuda hafiz allah hafiz musafir bidai goodbye farewell bye رخصت الوداع حافظ مسافر",
+  "s": [
+   {
+    "a": "أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ",
+    "u": "میں تمہارے دین، تمہاری امانت اور تمہارے انجام کار کو اللہ کے سپرد کرتا ہوں۔",
+    "e": "I entrust to Allaah your religion what you are responsible for and your final deeds.",
+    "ref": "Sunan Abi Dawud 2600",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "place",
+  "cat": "travel",
+  "t": "Nayi jagah pohanchne ki dua",
+  "u": "نئی جگہ ٹھہرنے کی دعا",
+  "w": "Arriving at a hotel, a camp or any new place",
+  "k": "nayi nai jagah hotel kamra room pohanchna pahunch thehrna rukna manzil jungle new place arrive stay camp نئی جگہ ہوٹل کمرہ پہنچ ٹھہرنے منزل",
+  "s": [
+   {
+    "a": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+    "u": "میں اللہ (سے اس) کے مکمل ترین کلمات کی پناہ طلب کرتا ہوں ہر اس چیز کے شر سے جو اس نے پیدا کی۔",
+    "e": "I seek refuge in the Perfect Word of Allah from the evil of what He has created.",
+    "ref": "Sahih Muslim 2708"
+   }
+  ]
+ },
+ {
+  "id": "climb",
+  "cat": "travel",
+  "t": "Upar chadhte, neeche utarte",
+  "u": "اوپر چڑھتے اور نیچے اترتے",
+  "w": "Going up say Allahu Akbar, coming down say SubhanAllah",
+  "k": "upar neeche seerhi seedhi seerhiyan lift pahar pahaad chadhna charhna utarna stairs up down hill elevator escalator اوپر نیچے سیڑھی سیڑھیاں لفٹ پہاڑ اترنے",
+  "s": [
+   {
+    "a": "كُنَّا إِذَا صَعِدْنَا كَبَّرْنَا، وَإِذَا تَصَوَّبْنَا سَبَّحْنَا",
+    "u": "جب ہم بلندی پر چڑھتے تو «الله اكبر» کہتے اور نشیب میں اترتے تو «سبحان الله» کہتے تھے۔",
+    "e": "Whenever we went up a place we would say Takbir, and whenever we went down we would say, \"Subhan Allah.",
+    "ref": "Sahih al-Bukhari 2994"
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "cat": "work",
+  "t": "Kaam ya office shuru karna",
+  "u": "کام یا دفتر شروع کرنا",
+  "w": "No single dua is fixed for starting work. Say Bismillah; these authentic duas suit it well",
+  "k": "kaam kam office daftar dukan dukaan naukri nokri job karobar shuru rizq rizk rozi work start starting business shop کام دفتر آفس دکان نوکری کاروبار شروع رزق روزی",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً",
+    "u": "اے اللہ! میں تجھ سے نفع بخش علم، پاکیزہ روزی اور مقبول عمل کا سوال کرتا ہوں۔",
+    "e": "O Allah, I ask You for beneficial knowledge, goodly provision and acceptable deeds.",
+    "ref": "Sunan Ibn Majah 925",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Fouad Abd al-Baqi); Daif (Zubair Ali Zai)"
+   },
+   {
+    "a": "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ۝ وَيَسِّرۡ لِيٓ أَمۡرِي ۝ وَٱحۡلُلۡ عُقۡدَةࣰ مِّن لِّسَانِي ۝ يَفۡقَهُواْ قَوۡلِي",
+    "u": "کہا میرے پروردگار (اس کام کے لئے) میرا سینہ کھول دے۔ اور میرا کام آسان کردے۔ اور میری زبان کی گرہ کھول دے۔ تاکہ وہ بات سمجھ لیں",
+    "e": "[Moses] said, \"My Lord, expand for me my breast [with assurance]. And ease for me my task. And untie the knot from my tongue. That they may understand my speech.",
+    "ref": "Qur’an, Taa-Haa 20:25-28",
+    "q": 1
+   },
+   {
+    "a": "اللَّهُمَّ بَارِكْ لأُمَّتِي فِي بُكُورِهَا",
+    "u": "اے اللہ! میری امت کے لیے دن کے ابتدائی حصہ میں برکت دے۔",
+    "e": "O Allah, bless my people in their early mornings.",
+    "ref": "Sunan Abi Dawud 2606",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih Lighairihi (Shuaib Al Arnaut); Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "trade",
+  "cat": "work",
+  "t": "Karobar aur kamai ke adaab",
+  "u": "کاروبار اور کمائی کے آداب",
+  "w": "Honest earning",
+  "k": "karobar tijarat business bechna khareedna kharidna shopping bazaar bazar market dukan dukaan kamai halal rizq adab adaab sell buy trade کاروبار تجارت بیچنے خریدنے بازار دکان کمائی حلال رزق",
+  "s": [
+   {
+    "a": "فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَتَمَا وَكَذَبَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا",
+    "u": "پس اگر دونوں نے سچائی سے کام لیا اور ہر بات صاف صاف کھول دی تو ان کی خرید و فروخت میں برکت ہوتی ہے لیکن اگر کوئی بات چھپا رکھی یا جھوٹ کہی تو ان کی برکت ختم کر دی جاتی ہے۔",
+    "e": "If both the parties spoke the truth and described the defects and qualities (of the goods), then they would be blessed in their transaction, and if they told lies or hid something, then the blessings of their transaction would be lost.",
+    "ref": "Sahih al-Bukhari 2079"
+   },
+   {
+    "a": "مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ",
+    "u": "کسی انسان نے اس شخص سے بہتر روزی نہیں کھائی، جو خود اپنے ہاتھوں سے کما کر کھاتا ہے۔",
+    "e": "Nobody has ever eaten a better meal than that which one has earned by working with one's own hands.",
+    "ref": "Sahih al-Bukhari 2072"
+   }
+  ]
+ },
+ {
+  "id": "istikhara",
+  "cat": "work",
+  "t": "Istikhara ki dua",
+  "u": "استخارہ کی دعا",
+  "w": "Pray two rak‘ahs, then this, naming your matter",
+  "k": "istikhara istikhaara faisla mashwara rishta decision decide choice guidance استخارہ فیصلہ مشورہ رشتہ",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ وَتَعْلَمُ وَلاَ أَعْلَمُ وَأَنْتَ عَلاَّمُ الْغُيُوبِ اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعِيشَتِي وَعَاقِبَةِ أَمْرِي أَوْ قَالَ فِي عَاجِلِ أَمْرِي وَآجِلِهِ فَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعِيشَتِي وَعَاقِبَةِ أَمْرِي أَوْ قَالَ فِي عَاجِلِ أَمْرِي وَآجِلِهِ فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
+    "u": "اے اللہ! میں تیرے علم کے ذریعے تجھ سے بھلائی طلب کرتا ہوں، اور تیری طاقت کے ذریعے تجھ سے طاقت طلب کرتا ہوں، اور تجھ سے تیرے فضل کا سوال کرتا ہوں، تو قدرت رکھتا ہے اور میں قدرت نہیں رکھتا، تو علم والا ہے اور میں لا علم ہوں، تو تمام غیبوں کو خوب جاننے والا ہے، اے اللہ اگر تو جانتا ہے کہ یہ کام میرے حق میں، میرے دین، میری روزی اور انجام کے اعتبار سے (یا آپ نے فرمایا: یا میری دنیا اور آخرت کے لحاظ سے) بہتر ہے، تو اسے تو میرے لیے آسان بنا دے اور مجھے اس میں برکت عطا فرما، اور اگر تو جانتا ہے کہ یہ کام میرے حق میں، میرے دین، میری روزی اور انجام کے اعتبار سے یا فرمایا میری دنیا اور آخرت کے لحاظ سے میرے لیے برا ہے تو اسے تو مجھ سے پھیر دے اور مجھے اس سے پھیر دے اور میرے لیے خیر مقدر فرما دے وہ جہاں بھی ہو، پھر مجھے اس پر راضی کر دے۔",
+    "e": "O Allah! I consult Your knowledge, and seek ability from Your power, and I ask You from Your magnificent bounty, for indeed You have power and I do not have power, and You know while I do not know, and You know the unseen. O Allah! If you know that this matter is good for me in my religion or my livelihood, and for my life in the Hereafter - or he said: for my present and future - then make it easy for me, then bless me in it. If You know that this matter is bad for me in my religion and my livelihood and my life in the Hereafter - or he said: for my present and future - then divert it from me and divert me from it, enable me to find the good wherever it is, then make me pleased with it.",
+    "ref": "Jami‘ at-Tirmidhi 480",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan Sahih (Bashar Awad Maarouf); Sahih Bukhari (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "debt",
+  "cat": "work",
+  "t": "Qarz ada hone ki dua",
+  "u": "قرض کی ادائیگی کی دعا",
+  "w": "When debts weigh on you",
+  "k": "qarz qarza karz udhaar paisa paise tangi loan debt money قرض قرضہ ادھار پیسے تنگی",
+  "s": [
+   {
+    "a": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+    "u": "اے اللہ! تو ہمیں حلال دے کر حرام سے کفایت کر دے، اور اپنے فضل (رزق، مال و دولت) سے نواز کر اپنے سوا کسی اور سے مانگنے سے بے نیاز کر دے۔",
+    "e": "O Allah, suffice me with Your lawful against Your prohibited, and make me independent of all those besides You.",
+    "ref": "Jami‘ at-Tirmidhi 3563",
+    "g": "Hasan (Ahmad Muhammad Shakir); Hasan (Al-Albani); Hasan (Bashar Awad Maarouf); Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "study",
+  "cat": "work",
+  "t": "Parhai aur imtihan ki dua",
+  "u": "پڑھائی اور امتحان کی دعا",
+  "w": "Before studying, an exam or an interview",
+  "k": "parhai parhna padhai padhna imtihan imtehan exam paper test interview ilm school college university speech presentation study knowledge پڑھائی پڑھنے امتحان پرچہ انٹرویو علم سکول",
+  "s": [
+   {
+    "a": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمࣰا",
+    "u": "تو خدا جو سچا بادشاہ ہے عالی قدر ہے۔ اور قرآن کی وحی جو تمہاری طرف بھیجی جاتی ہے اس کے پورا ہونے سے پہلے قرآن کے (پڑھنے کے) لئے جلدی نہ کیا کرو اور دعا کرو کہ میرے پروردگار مجھے اور زیادہ علم دے",
+    "e": "So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.",
+    "ref": "Qur’an, Taa-Haa 20:114",
+    "q": 1
+   },
+   {
+    "a": "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ۝ وَيَسِّرۡ لِيٓ أَمۡرِي ۝ وَٱحۡلُلۡ عُقۡدَةࣰ مِّن لِّسَانِي ۝ يَفۡقَهُواْ قَوۡلِي",
+    "u": "کہا میرے پروردگار (اس کام کے لئے) میرا سینہ کھول دے۔ اور میرا کام آسان کردے۔ اور میری زبان کی گرہ کھول دے۔ تاکہ وہ بات سمجھ لیں",
+    "e": "[Moses] said, \"My Lord, expand for me my breast [with assurance]. And ease for me my task. And untie the knot from my tongue. That they may understand my speech.",
+    "ref": "Qur’an, Taa-Haa 20:25-28",
+    "q": 1
+   }
+  ]
+ },
+ {
+  "id": "salam",
+  "cat": "people",
+  "t": "Salam ke adaab",
+  "u": "سلام کے آداب",
+  "w": "Spread salam. Each longer greeting earns more",
+  "k": "salam salaam assalam milna mulaqat jawab hello greeting meet greet سلام السلام ملنے ملاقات جواب",
+  "s": [
+   {
+    "a": "لاَ تَدْخُلُونَ الْجَنَّةَ حَتَّى تُؤْمِنُوا وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا. أَوَلاَ أَدُلُّكُمْ عَلَى شَىْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ أَفْشُوا السَّلاَمَ بَيْنَكُمْ",
+    "u": "تم جنت میں داخل نہیں ہو گے یہاں تک کہ تم مومن ہو جاؤ، اور تم مو من نہیں ہو سکتے یہاں تک کہ ایک دوسرے سے محبت کرو۔ کیا تمہیں ایسی چیز نہ بتاؤں کہ جب تم اس پر عمل کرو تو ایک دوسرے کے ساتھ محبت کرنے لگو، آپس میں سلام عام کرو۔",
+    "e": "You shall not enter Paradise so long as you do not affirm belief (in all those things which are the articles of faith) and you will not believe as long as you do not love one another. Should I not direct you to a thing which, if you do, will foster love amongst you: (i. e.) give currency to (the practice of paying salutation to one another by saying) as-salamu alaikum.",
+    "ref": "Sahih Muslim 54"
+   },
+   {
+    "a": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ السَّلاَمُ عَلَيْكُمْ. فَرَدَّ عَلَيْهِ السَّلاَمَ ثُمَّ جَلَسَ فَقَالَ النَّبِيُّ صلى الله عليه وسلم عَشْرٌ. ثُمَّ جَاءَ آخَرُ فَقَالَ السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ. فَرَدَّ عَلَيْهِ فَجَلَسَ فَقَالَ عِشْرُونَ. ثُمَّ جَاءَ آخَرُ فَقَالَ السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. فَرَدَّ عَلَيْهِ فَجَلَسَ فَقَالَ ثَلاَثُونَ",
+    "u": "ایک شخص نبی اکرم صلی اللہ علیہ وسلم کے پاس آیا اور اس نے السلام علیکم کہا، آپ نے اسے سلام کا جواب دیا، پھر وہ بیٹھ گیا، تو نبی اکرم صلی اللہ علیہ وسلم نے فرمایا: اس کو دس نیکیاں ملیں پھر ایک اور شخص آیا، اس نے السلام علیکم ورحمتہ اﷲ کہا، آپ نے اسے جواب دیا، پھر وہ شخص بھی بیٹھ گیا، آپ نے فرمایا: اس کو بیس نیکیاں ملیں پھر ایک اور شخص آیا اس نے السلام علیکم ورحمتہ اﷲ وبرکاتہ کہا، آپ نے اسے بھی جواب دیا، پھر وہ بھی بیٹھ گیا، آپ نے فرمایا: اسے تیس نیکیاں ملیں۔",
+    "e": "A man came to the Prophet (ﷺ) and said: Peace be upon you! He responded to his salutation. He then sat down. The Prophet (ﷺ) said: Ten. Another man came and said: Peace and Allah's mercy be upon you! He responded to his salutation when he sat down. He said: Twenty. Another man came and said: Peace and Allah's mercy and blessings be upon you! He responded to him and said when he sat down: and blessings be upon you! He responded to him and said when he sat down: Thirty.",
+    "ref": "Sunan Abi Dawud 5195",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "sneeze",
+  "cat": "people",
+  "t": "Cheenk aane ki dua",
+  "u": "چھینک کی دعا",
+  "w": "What to say, and what others reply",
+  "k": "cheenk chheenk chink cheenkna chhink nazla sneeze sneezing چھینک چھینکنے نزلہ",
+  "s": [
+   {
+    "a": "إِذَا عَطَسَ أَحَدُكُمْ فَلْيَقُلِ الْحَمْدُ لِلَّهِ. وَلْيَقُلْ لَهُ أَخُوهُ أَوْ صَاحِبُهُ يَرْحَمُكَ اللَّهُ. فَإِذَا قَالَ لَهُ يَرْحَمُكَ اللَّهُ. فَلْيَقُلْ يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+    "u": "جب تم میں سے کوئی چھینکے تو «الحمد الله» کہے اور اس کا بھائی یا اس کا ساتھی (راوی کو شبہ تھا) «يرحمك الله» کہے۔ جب ساتھی «يرحمك الله» کہے تو اس کے جواب میں چھینکنے والا «يهديكم الله ويصلح بالكم»۔",
+    "e": "If anyone of you sneezes, he should say 'Al-Hamduli l-lah' (Praise be to Allah), and his (Muslim) brother or companion should say to him, 'Yar-hamuka-l-lah' (May Allah bestow his Mercy on you). When the latter says 'Yar-hamuka-llah\", the former should say, 'Yahdikumul-lah wa Yuslih balakum' (May Allah give you guidance and improve your condition)",
+    "ref": "Sahih al-Bukhari 6224"
+   }
+  ]
+ },
+ {
+  "id": "yawn",
+  "cat": "people",
+  "t": "Jamai aane par",
+  "u": "جمائی آنے پر",
+  "w": "Hold it back and cover your mouth",
+  "k": "jamai jamhai jamaee yawn yawning جمائی جماہی",
+  "s": [
+   {
+    "a": "إِذَا تَثَاءَبَ أَحَدُكُمْ فَلْيَرُدَّهُ مَا اسْتَطَاعَ وَلاَ يَقُلْ هَاهْ هَاهْ فَإِنَّمَا ذَلِكُمْ مِنَ الشَّيْطَانِ يَضْحَكُ مِنْهُ",
+    "u": "جب تم میں سے کسی کو جمائی آئے، تو جہاں تک ہو سکے اسے روکے رہے، اور ہاہ ہاہ نہ کہے، اس لیے کہ یہ شیطان کی طرف سے ہوتی ہے، وہ اس پر ہنستا ہے۔",
+    "e": "When one of you yawns, he should restrain it as much as possible, and should not say Ha, Ha, for that is from the devil who laughs at him.",
+    "ref": "Sunan Abi Dawud 5028",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih Bukhari (6226) (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "thanks",
+  "cat": "people",
+  "t": "Shukriya ada karna",
+  "u": "شکریہ ادا کرنے کی دعا",
+  "w": "When someone does you a kindness",
+  "k": "shukriya shukria jazakallah jazak ehsan madad gift tohfa thanks thank شکریہ جزاک احسان مدد تحفہ",
+  "s": [
+   {
+    "a": "جَزَاكَ اللَّهُ خَيْرًا",
+    "u": "اللہ تعالیٰ تم کو بہتر بدلا دے۔",
+    "e": "May Allah reward you in goodness.",
+    "ref": "Jami‘ at-Tirmidhi 2035",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan (Bashar Awad Maarouf); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "anger",
+  "cat": "people",
+  "t": "Gussa aane par",
+  "u": "غصہ آنے پر",
+  "w": "To cool anger",
+  "k": "gussa ghussa gusa ghusa naraz larai jhagra anger angry غصہ ناراض لڑائی جھگڑا",
+  "s": [
+   {
+    "a": "إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ لَوْ قَالَ أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "u": "اگر یہ شخص اسے کہہ لے تو اس کا غصہ دور ہو جائے۔ اگر یہ «أعوذ بالله من الشيطان الرجيم» کہہ لے۔",
+    "e": "I know a word (sentence) the saying of which will cause him to relax if this man says it. Only if he said, \"I seek refuge with Allah from Satan, the outcast.",
+    "ref": "Sahih al-Bukhari 6115"
+   },
+   {
+    "a": "لاَ تَغْضَبْ",
+    "u": "غصہ نہ ہوا کر۔",
+    "e": "Do not become angry and furious.",
+    "ref": "Sahih al-Bukhari 6116"
+   }
+  ]
+ },
+ {
+  "id": "gathering",
+  "cat": "people",
+  "t": "Majlis se uthne ki dua",
+  "u": "مجلس سے اٹھنے کی دعا",
+  "w": "Before leaving a gathering or meeting",
+  "k": "majlis mehfil meeting uthna uthne khatam gathering class end مجلس محفل میٹنگ اٹھنے ختم",
+  "s": [
+   {
+    "a": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+    "u": "پاک ہے تو اے اللہ! اور سب تعریف تیرے لیے ہے، میں گواہی دیتا ہوں کہ تیرے سوا کوئی معبود برحق نہیں، میں تجھ سے مغفرت چاہتا ہوں اور تیری طرف رجوع کرتا ہوں۔",
+    "e": "Glory is to You, O Allah, and praise, I bear witness that there is none worthy of worship except You, I seek You forgiveness, and I repent to You.",
+    "ref": "Jami‘ at-Tirmidhi 3433",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Hasan Sahih (Bashar Awad Maarouf); Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "manners",
+  "cat": "people",
+  "t": "Milne julne ke adaab",
+  "u": "ملنے جلنے کے آداب",
+  "w": "Kindness to neighbours, guests and everyone you meet",
+  "k": "adab adaab akhlaq padosi parosi mehman muskurana smile rasta sadak baat neighbour guest manners road آداب اخلاق پڑوسی مہمان مسکرانا راستہ سڑک بات",
+  "s": [
+   {
+    "a": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+    "u": "اپنے بھائی کے سامنے تمہارا مسکرانا تمہارے لیے صدقہ ہے۔",
+    "e": "Your smiling in the face of your brother is charity.",
+    "ref": "Jami‘ at-Tirmidhi 1956",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Isnaad Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+    "u": "جو کوئی اللہ اور آخرت کے دن پر ایمان رکھتا ہو وہ اپنے پڑوسی کو تکلیف نہ پہنچائے اور جو کوئی اللہ اور آخرت کے دن پر ایمان رکھتا ہو وہ اپنے مہمان کی عزت کرے اور جو کوئی اللہ اور آخرت کے دن پر ایمان رکھتا ہو وہ اچھی بات زبان سے نکالے ورنہ خاموش رہے۔",
+    "e": "Anybody who believes in Allah and the Last Day should not harm his neighbor, and anybody who believes in Allah and the Last Day should entertain his guest generously and anybody who believes in Allah and the Last Day should talk what is good or keep quiet.",
+    "ref": "Sahih al-Bukhari 6018"
+   },
+   {
+    "a": "غَضُّ الْبَصَرِ، وَكَفُّ الأَذَى، وَرَدُّ السَّلاَمِ، وَالأَمْرُ بِالْمَعْرُوفِ وَالنَّهْىُ عَنِ الْمُنْكَرِ",
+    "u": "نظر نیچی رکھنا، راہ گیروں کو نہ ستانا، سلام کا جواب دینا، بھلائی کا حکم دینا اور برائی سے روکنا۔",
+    "e": "Lowering your gaze, refraining from harming others, returning greeting, and enjoining what is good, and forbidding what is evil.",
+    "ref": "Sahih al-Bukhari 6229"
+   },
+   {
+    "a": "إِذَا كُنْتُمْ ثَلاَثَةً فَلاَ يَتَنَاجَى رَجُلاَنِ دُونَ الآخَرِ، حَتَّى تَخْتَلِطُوا بِالنَّاسِ، أَجْلَ أَنْ يُحْزِنَهُ",
+    "u": "جب تین آدمی ہوں تو تیسرے ساتھی کو چھوڑ کر تم آپس میں کانا پھوسی (سرگوشی) نہ کیا کرو۔ اس لیے کہ لوگوں کو رنج ہو گا البتہ اگر دوسرے آدمی بھی ہوں تو مضائقہ نہیں۔",
+    "e": "When you are three persons sitting together, then no two of you should hold secret counsel excluding the third person until you are with some other people too, for that would grieve him.",
+    "ref": "Sahih al-Bukhari 6290"
+   },
+   {
+    "a": "حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ خَمْسٌ رَدُّ السَّلاَمِ، وَعِيَادَةُ الْمَرِيضِ، وَاتِّبَاعُ الْجَنَائِزِ، وَإِجَابَةُ الدَّعْوَةِ، وَتَشْمِيتُ الْعَاطِسِ",
+    "u": "مسلمان کے مسلمان پر پانچ حق ہیں سلام کا جواب دینا، مریض کا مزاج معلوم کرنا، جنازے کے ساتھ چلنا، دعوت قبول کرنا، اور چھینک پر (اس کے «الحمدلله» کے جواب میں) «يرحمک الله» کہنا۔",
+    "e": "The rights of a Muslim on the Muslims are five: to respond to the salaam, visiting the sick, to follow the funeral processions, to accept an invitation, and to reply to those who sneeze.",
+    "ref": "Sahih al-Bukhari 1240"
+   }
+  ]
+ },
+ {
+  "id": "goodnews",
+  "cat": "people",
+  "t": "Khushkhabri milne par",
+  "u": "خوشخبری ملنے پر",
+  "w": "Good news: the Prophet ﷺ fell into sajdah of thanks",
+  "k": "khushi khushkhabri khush kamyabi shukar shukr sajda good news happy success خوشی خوشخبری خوش کامیابی شکر سجدہ",
+  "s": [
+   {
+    "a": "كَانَ إِذَا أَتَاهُ أَمْرٌ يَسُرُّهُ أَوْ يُسَرُّ بِهِ خَرَّ سَاجِدًا شُكْرًا لِلَّهِ",
+    "u": "جب کوئی ایسا معاملہ آتا جس سے آپ خوش ہوتے، یا وہ خوش کن معاملہ ہوتا، تو آپ اللہ تعالیٰ کا شکر ادا کرنے کے لیے سجدے میں گر پڑتے۔",
+    "e": "When the Prophet (ﷺ) heard news that made him happy, or for which one should be happy, he would fall down prostrate in gratitude to Allah.",
+    "ref": "Sunan Ibn Majah 1394",
+    "g": "Hasan (Al-Albani); Hasan (Muhammad Fouad Abd al-Baqi); Hasan Lighairihi (Shuaib Al Arnaut); Isnaad Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "sick",
+  "cat": "sick",
+  "t": "Beemar ki ayadat ki dua",
+  "u": "بیمار کی عیادت کی دعا",
+  "w": "Visiting someone who is ill. Say the second one seven times",
+  "k": "beemar bimar bemar bimari ayadat hospital mareez tabiyat tabiat bukhar sick ill patient visit بیمار بیماری عیادت ہسپتال مریض طبیعت بخار شفا",
+  "s": [
+   {
+    "a": "لاَ بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+    "u": "کوئی فکر نہیں اگر اللہ نے چاہا (یہ مرض) گناہوں سے پاک کرنے والا ہو گا۔",
+    "e": "Don't worry, Allah willing, (your sickness will be) an expiation for your sins.",
+    "ref": "Sahih al-Bukhari 5662"
+   },
+   {
+    "a": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+    "u": "میں عظمت والے اللہ جو عرش عظیم کا مالک ہے سے دعا کرتا ہوں کہ وہ تم کو شفاء دے۔",
+    "e": "I ask Allah, the Mighty, the Lord of the mighty Throne, to cure you.",
+    "ref": "Sunan Abi Dawud 3106",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Isnaad Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا",
+    "u": "اے اللہ! لوگوں کے پالنے والے! تکلیف کو دور کر دے، اسے شفاء دیدے تو ہی شفاء دینے والا ہے۔ تیری شفاء کے سوا کوئی شفاء نہیں، ایسی شفاء (دے) کہ کسی قسم کی بیماری باقی نہ رہ جائے۔",
+    "e": "O Allah, the Lord of the people! Remove the trouble and heal the patient, for You are the Healer. No healing is of any avail but Yours; healing that will leave behind no ailment.",
+    "ref": "Sahih al-Bukhari 5743"
+   }
+  ]
+ },
+ {
+  "id": "pain",
+  "cat": "sick",
+  "t": "Dard ki dua",
+  "u": "درد کی دعا",
+  "w": "Hand on the pain: Bismillah three times, then this seven times",
+  "k": "dard takleef sar sir pait daant kamar pain ache headache hurt درد تکلیف سر پیٹ دانت کمر",
+  "s": [
+   {
+    "a": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+    "u": "میں اللہ تعالیٰ کی پناہ مانگتا ہوں اس چیز کی برائی سے جس کو پاتا ہوں اور جس سے ڈرتا ہوں۔",
+    "e": "I seek refuge with Allah and with His Power from the evil that I find and that I fear.",
+    "ref": "Sahih Muslim 2202"
+   }
+  ]
+ },
+ {
+  "id": "evileye",
+  "cat": "sick",
+  "t": "Nazar e bad se hifazat",
+  "u": "نظرِ بد سے حفاظت",
+  "w": "For yourself and your children",
+  "k": "nazar buri bad jadu hasad bacha bache bachay bachon evil eye protection children نظر بد بری جادو حسد بچہ بچے بچوں حفاظت",
+  "s": [
+   {
+    "a": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ",
+    "u": "میں پناہ مانگتا ہوں اللہ کے پورے پورے کلمات کے ذریعہ ہر ایک شیطان سے اور ہر زہریلے جانور سے اور ہر نقصان پہنچانے والی نظر بد سے۔",
+    "e": "I seek Refuge with Your Perfect Words from every devil and from poisonous pests and from every evil, harmful, envious eye.",
+    "ref": "Sahih al-Bukhari 3371"
+   },
+   {
+    "a": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+    "u": "کہو کہ میں صبح کے پروردگار کی پناہ مانگتا ہوں۔ ہر چیز کی بدی سے جو اس نے پیدا کی۔ اور شب تاریکی کی برائی سے جب اس کااندھیرا چھا جائے۔ اور گنڈوں پر (پڑھ پڑھ کر) پھونکنے والیوں کی برائی سے۔ اور حسد کرنے والے کی برائی سے جب حسد کرنے لگے",
+    "e": "Say, \"I seek refuge in the Lord of daybreak. From the evil of that which He created. And from the evil of darkness when it settles. And from the evil of the blowers in knots. And from the evil of an envier when he envies.",
+    "ref": "Qur’an, Al-Falaq 113:1-5",
+    "q": 1
+   }
+  ]
+ },
+ {
+  "id": "mashallah",
+  "cat": "sick",
+  "t": "Koi cheez pasand aaye to",
+  "u": "کوئی چیز پسند آئے تو برکت کی دعا",
+  "w": "Ask Allah to bless it, so your eye does no harm",
+  "k": "pasand acha achi khoobsurat mashallah barkat tareef nazar like beautiful praise پسند اچھا خوبصورت ماشاءاللہ برکت تعریف نظر",
+  "s": [
+   {
+    "a": "إِذَا رَأَى أَحَدُكُمْ مِنْ أَخِيهِ مَا يُعْجِبُهُ فَلْيَدْعُ لَهُ بِالْبَرَكَةِ",
+    "u": "جب تم میں سے کوئی شخص اپنے بھائی کی کسی ایسی چیز کو دیکھے جو اس کے دل کو بھا جائے تو اسے اس کے لیے برکت کی دعا کرنی چاہیئے۔",
+    "e": "If he sees something that he likes, then let him pray for blessing for him.",
+    "ref": "Sunan Ibn Majah 3509",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Fouad Abd al-Baqi); Sahih (Shuaib Al Arnaut); Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "distress",
+  "cat": "hard",
+  "t": "Pareshani aur gham ki dua",
+  "u": "پریشانی اور غم کی دعا",
+  "w": "When worried, sad or under pressure",
+  "k": "pareshani pareshan gham dukh udas tension fikar ghabrahat mushkil bechaini dil stress worry sad anxiety depression difficult پریشانی پریشان غم دکھ اداس ٹینشن فکر گھبراہٹ مشکل بے چینی",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+    "u": "اے اللہ! میں تیری پناہ مانگتا ہوں غم و الم سے، عاجزی سے، سستی سے، بزدلی سے، بخل، قرض چڑھ جانے اور لوگوں کے غلبہ سے۔",
+    "e": "O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.",
+    "ref": "Sahih al-Bukhari 6369"
+   },
+   {
+    "a": "لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ، وَرَبُّ الأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+    "u": "اللہ صاحب عظمت اور بردبار کے سوا کوئی معبود نہیں، اللہ کے سوا کوئی معبود نہیں جو عرش عظیم کا رب ہے، اللہ کے سوا کوئی معبود نہیں جو آسمانوں اور زمینوں کا رب ہے اور عرش عظیم کا رب ہے۔",
+    "e": "There is no god but Allah, the Great, the Tolerant, there is no god but Allah, the Lord of the Magnificent Throne There is no god but Allah, the Lord of the Heaven and the earth, the Lord of the Edifying Throne.",
+    "ref": "Sahih al-Bukhari 6346",
+    "n": "English from the narration in Sahih Muslim 2730"
+   },
+   {
+    "a": "لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+    "u": "تیرے سوا کوئی معبود برحق نہیں، تو پاک ہے، میں ہی ظالم (خطاکار) ہوں۔",
+    "e": "There is none worthy of worship except You, Glory to You, Indeed, I have been of the transgressors.",
+    "ref": "Jami‘ at-Tirmidhi 3505",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Isnaad Sahih (Zubair Ali Zai)"
+   },
+   {
+    "a": "يَا حَىُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
+    "u": "اے زندہ اور ہمیشہ رہنے والے! تیری رحمت کے وسیلے سے تیری مدد چاہتا ہوں۔",
+    "e": "O Living, O Self-Sustaining Sustainer! In Your Mercy do I seek relief.",
+    "ref": "Jami‘ at-Tirmidhi 3524",
+    "g": "Hasan (Al-Albani); Hasan (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "loss",
+  "cat": "hard",
+  "t": "Nuqsan ya musibat par",
+  "u": "نقصان یا مصیبت پر",
+  "w": "On any loss, or news of a death",
+  "k": "nuqsan musibat gum kho gaya chori haadsa accident inna lillah maut mout inteqal death died loss lost نقصان مصیبت گم کھو چوری حادثہ موت انتقال وفات",
+  "s": [
+   {
+    "a": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+    "u": "بےشک ہم اللہ کے ہیں اور اسی کی طرف لوٹنے والے ہیں۔ اے اللہ!مجھے میری مصیبت کا اجردے اور مجھے اس کا بہتر بدل عطا فرما۔",
+    "e": "We belong to Allah and to Him shall we return; O Allah, reward me for my affliction and give me something better than it in exchange for it.",
+    "ref": "Sahih Muslim 918"
+   }
+  ]
+ },
+ {
+  "id": "fear",
+  "cat": "hard",
+  "t": "Dushman ya zulm ka dar",
+  "u": "دشمن یا ظلم کا خوف",
+  "w": "When you fear someone’s harm",
+  "k": "dushman dar darr khauf zulm zalim police boss enemy fear afraid scared danger دشمن ڈر خوف ظلم ظالم خطرہ",
+  "s": [
+   {
+    "a": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    "u": "ہمارے لیے اللہ کافی ہے اور وہی بہترین کام بنانے والا ہے۔",
+    "e": "Allah is Sufficient for us and He Is the Best Disposer of affairs.",
+    "ref": "Sahih al-Bukhari 4563"
+   },
+   {
+    "a": "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+    "u": "اے اللہ! ہم تجھے ان کے بالمقابل کرتے ہیں اور ان کی برائیوں سے تیری پناہ طلب کرتے ہیں۔",
+    "e": "O Allah, we make Thee our shield against them, and take refuge in Thee from their evils.",
+    "ref": "Sunan Abi Dawud 1537",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih (Shuaib Al Arnaut); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "forgive",
+  "cat": "hard",
+  "t": "Tauba aur maafi ki dua",
+  "u": "توبہ اور معافی کی دعا",
+  "w": "Sayyidul Istighfar, the best words of asking forgiveness",
+  "k": "tauba toba gunah maafi mafi istighfar astaghfar sayyidul repent forgive forgiveness sin توبہ گناہ معافی استغفار بخشش",
+  "s": [
+   {
+    "a": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "u": "اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں۔ تو نے ہی مجھے پیدا کیا اور میں تیرا ہی بندہ ہوں میں اپنی طاقت کے مطابق تجھ سے کئے ہوئے عہد اور وعدہ پر قائم ہوں۔ ان بری حرکتوں کے عذاب سے جو میں نے کی ہیں تیری پناہ مانگتا ہوں مجھ پر نعمتیں تیری ہیں اس کا اقرار کرتا ہوں۔ میری مغفرت کر دے کہ تیرے سوا اور کوئی بھی گناہ نہیں معاف کرتا۔",
+    "e": "O Allah, You are my Lord, there is none worthy of worship except You, You created me and I am Your slave. I am adhering to Your covenant and Your promise as much as I am able to, I seek refuge in You from the evil of what I have done. I admit to You your blessings upon me, and I admit to my sins. So forgive me, for there is none who can forgive sins except You.",
+    "ref": "Sahih al-Bukhari 6306",
+    "n": "English from the narration in Jami‘ at-Tirmidhi 3393"
+   }
+  ]
+ },
+ {
+  "id": "allneeds",
+  "cat": "hard",
+  "t": "Har bhalai ki dua",
+  "u": "ہر بھلائی کی دعا",
+  "w": "For every good in this life and the next",
+  "k": "rabbana har bhalai kamyabi duniya akhirat jami general good success ربنا بھلائی دنیا آخرت کامیابی",
+  "s": [
+   {
+    "a": "اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "u": "اے پروردگار! ہمارے! ہم کو دنیا میں بھی بہتری دے اور آخرت میں بھی بہتری اور ہم کو دوزخ کے عذاب سے بچائیو۔",
+    "e": "O Allah! Our Lord! Give us in this world that, which is good and in the Hereafter that, which is good and save us from the torment of the Fire.",
+    "ref": "Sahih al-Bukhari 4522"
+   }
+  ]
+ },
+ {
+  "id": "rain",
+  "cat": "weather",
+  "t": "Barish ki dua",
+  "u": "بارش کی دعا",
+  "w": "When it rains",
+  "k": "barish baarish barsaat barsat mausam mosam rain raining weather بارش برسات موسم",
+  "s": [
+   {
+    "a": "صَيِّبًا نَافِعًا",
+    "u": "اے اللہ! نفع بخشنے والی بارش برسا۔",
+    "e": "O Allah! Let it be a strong fruitful rain.",
+    "ref": "Sahih al-Bukhari 1032"
+   }
+  ]
+ },
+ {
+  "id": "wind",
+  "cat": "weather",
+  "t": "Tez hawa ya aandhi ki dua",
+  "u": "آندھی کی دعا",
+  "w": "When the wind is strong",
+  "k": "hawa aandhi andhi toofan tufan wind storm stormy ہوا آندھی طوفان",
+  "s": [
+   {
+    "a": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا فِيهَا وَخَيْرَ مَا أُرْسِلَتْ بِهِ وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+    "u": "اے اللہ!میں تجھ سے اس کی خیر اور بھلائی کا سوا ل کرتا ہوں۔ اور جو اس میں ہے اس کی اور جو کچھ اس کے زریعے بھیجا گیا ہے اس کی خیر (کا طلبگار ہوں) اور اس کے شر سے اور جو کچھ اس میں ہے اور جو اس میں بھیجا گیا ہے ا س کے شر سے تیری پناہ چاہتاہوں۔",
+    "e": "O Allah! I ask Thee for what is good in it, and the good which it contains, and the good of that which it was sent for. I seek refuge with Thee from what is evil in it, what evil it contains, and the evil of that what it was sent for.",
+    "ref": "Sahih Muslim 899"
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "cat": "weather",
+  "t": "Naya chand dekhne ki dua",
+  "u": "نیا چاند دیکھنے کی دعا",
+  "w": "On seeing the new moon",
+  "k": "chand chaand naya hilal mahina eid ramzan moon crescent چاند نیا ہلال مہینہ عید رمضان",
+  "s": [
+   {
+    "a": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالإِيمَانِ وَالسَّلاَمَةِ وَالإِسْلاَمِ رَبِّي وَرَبُّكَ اللَّهُ",
+    "u": "اے اللہ! مبارک کر ہمیں یہ چاند، برکت اور ایمان اور سلامتی اور اسلام کے ساتھ، (اے چاند!) میرا اور تمہارا رب اللہ ہے۔",
+    "e": "O Allah, bring it over us with blessing and faith, and security and Islam. My Lord and your Lord is Allah.",
+    "ref": "Jami‘ at-Tirmidhi 3451",
+    "g": "Sahih (Ahmad Muhammad Shakir); Sahih (Al-Albani); Daif (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "rooster",
+  "cat": "weather",
+  "t": "Murgh ya gadhe ki awaz par",
+  "u": "مرغ یا گدھے کی آواز پر",
+  "w": "At a rooster, ask of Allah’s bounty. At a donkey, seek refuge",
+  "k": "murgh murga murgha gadha gadhe awaz azan rooster donkey animal مرغ مرغا گدھا گدھے آواز",
+  "s": [
+   {
+    "a": "إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ، فَإِنَّهَا رَأَتْ مَلَكًا، وَإِذَا سَمِعْتُمْ نَهِيقَ الْحِمَارِ فَتَعَوَّذُوا بِاللَّهِ مِنَ الشَّيْطَانِ، فَإِنَّهُ رَأَى شَيْطَانًا",
+    "u": "جب مرغ کی بانگ سنو تو اللہ سے اس کے فضل کا سوال کیا کرو، کیونکہ اس نے فرشتے کو دیکھا ہے اور جب گدھے کی آواز سنو تو شیطان سے اللہ کی پناہ مانگو کیونکہ اس نے شیطان کو دیکھا ہے۔",
+    "e": "When you hear the crowing of roosters, ask for Allah's Blessings for (their crowing indicates that) they have seen an angel. And when you hear the braying of donkeys, seek Refuge with Allah from Satan for (their braying indicates) that they have seen a Satan.",
+    "ref": "Sahih al-Bukhari 3303"
+   }
+  ]
+ },
+ {
+  "id": "marriage",
+  "cat": "family",
+  "t": "Shaadi ki mubarakbad",
+  "u": "شادی کی مبارکباد",
+  "w": "To the bride and groom",
+  "k": "shaadi shadi nikah dulha dulhan mubarak mubarakbad walima wedding marriage congratulations شادی نکاح دولہا دلہن مبارک ولیمہ",
+  "s": [
+   {
+    "a": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+    "u": "اللہ تعالیٰ تم کو برکت دے اور اس برکت کو قائم و دائم رکھے، اور تم دونوں کو خیر پر جمع کر دے۔",
+    "e": "May Allah bless for you, and may He bless on you, and combine both of you in good (works)",
+    "ref": "Sunan Abi Dawud 2130",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Hasan Sahih (Shuaib Al Arnaut); Isnaad Sahih (Zubair Ali Zai)"
+   }
+  ]
+ },
+ {
+  "id": "couple",
+  "cat": "family",
+  "t": "Mian biwi ki dua",
+  "u": "میاں بیوی کی دعا",
+  "w": "Before intimacy",
+  "k": "biwi mian shohar humbistari sohbat suhag raat wife husband intimacy بیوی میاں شوہر ہمبستری صحبت",
+  "s": [
+   {
+    "a": "بِاسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
+    "u": "اللہ کے نام سے، اے اللہ! ہمیں شیطان سے دور رکھ اور جو کچھ تو ہمیں عطا فرمائے اسے بھی شیطان سے دور رکھ۔",
+    "e": "In the name of Allah, O Allah protect us against Satan and keep away the Satan from the one that you have bestowed upon us.",
+    "ref": "Sahih al-Bukhari 6388",
+    "n": "English from the narration in Sahih Muslim 1434"
+   }
+  ]
+ },
+ {
+  "id": "parents",
+  "cat": "family",
+  "t": "Walidain ke liye dua",
+  "u": "والدین کے لیے دعا",
+  "w": "For your mother and father",
+  "k": "walidain waldain maa ammi abbu baap walid walida parents mother father mom dad والدین ماں امی ابو باپ والد والدہ",
+  "s": [
+   {
+    "a": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرࣰا",
+    "u": "اور عجزو نیاز سے ان کے آگے جھکے رہو اور ان کے حق میں دعا کرو کہ اے پروردگار جیسا انہوں نے مجھے بچپن میں (شفقت سے) پرورش کیا ہے تو بھی اُن (کے حال) پر رحمت فرما",
+    "e": "And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.",
+    "ref": "Qur’an, Al-Israa 17:24",
+    "q": 1
+   },
+   {
+    "a": "رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ",
+    "u": "اے پروردگار حساب (کتاب) کے دن مجھ کو اور میرے ماں باپ کو اور مومنوں کو مغفرت کیجیو",
+    "e": "Our Lord, forgive me and my parents and the believers the Day the account is established.",
+    "ref": "Qur’an, Ibrahim 14:41",
+    "q": 1
+   }
+  ]
+ },
+ {
+  "id": "children",
+  "cat": "family",
+  "t": "Aulad ke liye dua",
+  "u": "اولاد کے لیے دعا",
+  "w": "For righteous children and a happy home",
+  "k": "aulad olad bacha bache bachay bachon beta beti family children kids son daughter pregnancy hamal اولاد بچہ بچے بچوں بیٹا بیٹی حمل",
+  "s": [
+   {
+    "a": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعۡيُنࣲ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا",
+    "u": "اور وہ جو (خدا سے) دعا مانگتے ہیں کہ اے پروردگار ہم کو ہماری بیویوں کی طرف سے (دل کا چین) اور اولاد کی طرف سے آنکھ کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا امام بنا",
+    "e": "And those who say, \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.",
+    "ref": "Qur’an, Al-Furqaan 25:74",
+    "q": 1
+   },
+   {
+    "a": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةࣰ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+    "u": "اس وقت زکریا نے اپنے پروردگار سے دعا کی (اور) کہا کہ پروردگار مجھے اپنی جناب سے اولاد صالح عطا فرما تو بے شک دعا سننے (اور قبول کرنے) والا ہے",
+    "e": "At that, Zechariah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.",
+    "ref": "Qur’an, Aal-i-Imraan 3:38",
+    "q": 1
+   }
+  ]
+ },
+ {
+  "id": "janaza",
+  "cat": "death",
+  "t": "Namaz e janaza ki dua",
+  "u": "نمازِ جنازہ کی دعا",
+  "w": "After the third takbir",
+  "k": "janaza janazah namaz mayyat maut funeral prayer dead جنازہ جنازے میت نماز",
+  "s": [
+   {
+    "a": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا وَشَاهِدِنَا وَغَائِبِنَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِيمَانِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِسْلاَمِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ وَلاَ تُضِلَّنَا بَعْدَهُ",
+    "u": "اے اللہ! تو بخش دے، ہمارے زندوں اور ہمارے مردوں کو، ہمارے چھوٹوں اور ہمارے بڑوں کو، ہمارے مردوں اور ہماری عورتوں کو، ہمارے حاضر اور ہمارے غائب کو، اے اللہ! تو ہم میں سے جس کو زندہ رکھے ایمان پر زندہ رکھ، اور ہم میں سے جس کو موت دے اسے اسلام پر موت دے، اے اللہ! ہم کو تو اس کے ثواب سے محروم نہ رکھنا، اور اس کے بعد ہمیں گمراہ نہ کرنا۔",
+    "e": "O Allah, forgive those of us who are living and those of us who are dead, those of us who are present and those of us who are absent, our young and our old, our male and our female. O Allah, to whomsoever of us Thou givest life grant him life as a believer, and whomsoever of us Thou takest in death take him in death as a follower of Islam. O Allah, do not withhold from us the reward (of faith) and do not lead us astray after his death.",
+    "ref": "Sunan Abi Dawud 3201",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Hasan Sahih (Shuaib Al Arnaut); Isnaad Hasan (Zubair Ali Zai)"
+   },
+   {
+    "a": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
+    "u": "اے اللہ!اسے بخش دے اس پر رحم فرما اور اسے عافیت دے، اسے معاف فرما اور اس کی باعزت ضیافت فرما اور اس کے داخل ہونے کی جگہ (قبر) کو وسیع فرما اور اس (کےگناہوں) کو پانی، برف اور اولوں سے دھو دے، اسے گناہوں سے اس طرح صاف کردے جس طرح تو نے سفید کپڑے کو میل کچیل سے صاف کیا اور اسے اس گھر کے بدلے میں بہتر گھر، اس کے گھر والوں کے بدلے میں بہتر گھر والے اور اس کی بیوی کے بدلے میں بہتر بیوی عطا فرما اور اس کو جنت میں داخل فرما اور قبر کے عذاب سے اور آگ کے عذاب سے اپنی پناہ عطا فرما۔",
+    "e": "O Allah! forgive him, have mercy upon him, give him peace and absolve him. Receive him with honour and make his grave spacious; wash him with water, snow and hail. Cleanse him from faults as Thou wouldst cleanse a white garment from impurity. Requite him with an abode more excellent than his abode, with a family better than his family, and with a mate better than his mate. Admit him to the Garden, and protect him from the torment of the grave and the torment of the Fire.",
+    "ref": "Sahih Muslim 963"
+   }
+  ]
+ },
+ {
+  "id": "grave",
+  "cat": "death",
+  "t": "Qabristan jaane ki dua",
+  "u": "قبرستان جانے کی دعا",
+  "w": "On entering a graveyard",
+  "k": "qabristan qabar kabristan kabar jana jaana graveyard cemetery grave قبرستان قبر جانے",
+  "s": [
+   {
+    "a": "السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ لَلَاحِقُونَ أَسْأَلُ اللَّهَ لَنَا وَلَكُمْ الْعَافِيَةَ",
+    "u": "مسلمانوں اور مومنوں کے ٹھکانے میں رہنے والو تم پر۔۔۔ اور ہم ان شاء اللہ ضرور (تمہارے ساتھ) ملنے والے ہیں، میں اللہ تعالیٰ سے اپنے اور تمھارے لئے عافیت مانگتا ہوں۔",
+    "e": "Peace be upon you, the inhabitants of the city, among the believers, and Muslims, and God willing we shall join you. I beg of Allah peace for us and for you.",
+    "ref": "Sahih Muslim 975"
+   }
+  ]
+ },
+ {
+  "id": "burial",
+  "cat": "death",
+  "t": "Qabar mein utaarte waqt",
+  "u": "قبر میں اتارتے وقت",
+  "w": "Lowering the dead into the grave",
+  "k": "qabar kabar dafan dafnana tadfeen mayyat burial bury grave قبر دفن تدفین میت",
+  "s": [
+   {
+    "a": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
+    "u": "جب میت کو قبر میں رکھتے تو: «بسم الله وعلى سنة رسول الله صلى الله عليه وسلم» کہتے تھے۔",
+    "e": "In the name of Allah, and following the Sunnah of the Messenger of Allah.",
+    "ref": "Sunan Abi Dawud 3213",
+    "g": "Sahih (Al-Albani); Sahih (Muhammad Muhyi Al-Din Abdul Hamid); Sahih (Zubair Ali Zai)"
+   }
+  ]
+ }
+]
